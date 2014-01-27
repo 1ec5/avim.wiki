@@ -10,7 +10,7 @@
 
 ### No longer supported
 
-* [Firefox Mobile](http://www.mozilla.org/en-US/mobile/) 0.7–4.0b3
+* [Fennec / Firefox Mobile](http://www.mozilla.org/en-US/mobile/) 0.7–4.0b3
 * [Flock](http://www.flock.com/) 1.2–2.6
 
 ### Discontinued
