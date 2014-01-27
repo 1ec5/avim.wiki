@@ -1,3 +1,5 @@
+AVIM can be installed into the following applications:
+
 * [Mozilla Firefox](http://www.mozilla.org/en-US/firefox/) 2.0+
 * [Mozilla Thunderbird](http://www.mozilla.org/en-US/thunderbird/) 2.0+
 * [SeaMonkey](http://www.seamonkey-project.org/) 1.1+
@@ -19,3 +21,7 @@
 * [Songbird](https://en.wikipedia.org/wiki/Songbird_%28software%29) 0.2.5+
 * [Eudora OSE](https://wiki.mozilla.org/Eudora_Releases)
 * [Spicebird](http://spicebird.org/) 0.7+
+
+### Other requirements
+
+To type Vietnamese into Silverlight applets, install [Microsoft Silverlight](http://www.microsoft.com/getsilverlight/get-started/install/) 2.0+.
