@@ -1,0 +1,21 @@
+* [Mozilla Firefox](http://www.mozilla.org/en-US/firefox/) 2.0+
+* [Mozilla Thunderbird](http://www.mozilla.org/en-US/thunderbird/) 2.0+
+* [SeaMonkey](http://www.seamonkey-project.org/) 1.1+
+* [Nightingale](http://getnightingale.com/)
+* [Postbox](http://www.postbox-inc.com/) 1.0+
+* [Komodo IDE](http://www.activestate.com/komodo-ide) / [Komodo Edit](http://www.activestate.com/komodo-edit) 4.0+
+* [Instantbird](http://www.instantbird.com/)
+* [BlueGriffon](http://www.bluegriffon.org/)
+* Any other application based on Mozilla 1.8.1+
+
+### No longer supported
+
+* [Firefox Mobile](http://www.mozilla.org/en-US/mobile/) 0.7–4.0b3
+
+### Discontinued
+
+* [Mozilla Prism](https://mozillalabs.com/en-US/prism/) 0.9+
+* [Flock](http://www.flock.com/) 1.2–2.6
+* [Songbird](https://en.wikipedia.org/wiki/Songbird_%28software%29) 0.2.5+
+* [Eudora OSE](https://wiki.mozilla.org/Eudora_Releases)
+* [Spicebird](http://spicebird.org/) 0.7+
