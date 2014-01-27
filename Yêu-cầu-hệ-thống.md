@@ -1,3 +1,5 @@
+Bạn có thể cài đặt AVIM vào các ứng dụng sau:
+
 * [Mozilla Firefox](http://www.mozilla.org/vi/firefox/) 2.0+
 * [Mozilla Thunderbird](http://www.mozilla.org/vi/thunderbird/) 2.0+
 * [SeaMonkey](http://www.seamonkey-project.org/) 1.1+
@@ -19,3 +21,7 @@
 * [Songbird](https://en.wikipedia.org/wiki/Songbird_%28software%29) 0.2.5+
 * [Eudora OSE](https://wiki.mozilla.org/Eudora_Releases)
 * [Spicebird](http://spicebird.org/) 0.7+
+
+### Các yêu cầu khác
+
+Để nhập tiếng Việt vào các applet Silverlight, hãy cài đặt [Microsoft Silverlight](http://www.microsoft.com/getsilverlight/get-started/install/) 2.0+.
