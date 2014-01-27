@@ -11,11 +11,11 @@
 ### No longer supported
 
 * [Firefox Mobile](http://www.mozilla.org/en-US/mobile/) 0.7–4.0b3
+* [Flock](http://www.flock.com/) 1.2–2.6
 
 ### Discontinued
 
 * [Mozilla Prism](https://mozillalabs.com/en-US/prism/) 0.9+
-* [Flock](http://www.flock.com/) 1.2–2.6
 * [Songbird](https://en.wikipedia.org/wiki/Songbird_%28software%29) 0.2.5+
 * [Eudora OSE](https://wiki.mozilla.org/Eudora_Releases)
 * [Spicebird](http://spicebird.org/) 0.7+
