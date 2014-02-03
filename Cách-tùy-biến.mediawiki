@@ -11,7 +11,7 @@ Các tùy chọn có sẵn:
 :* <code>TextboxEval</code> – thanh Mã nguồn, Bảng kiểm soát Lỗi
 :* <code>tx_tagName</code> – hộp Tên Thẻ, hộp thoại Chèn Nốt, Trình Kiểm tra DOM<br>Rất ít khi tên thẻ có ký tự không thuộc ASCII
 : Đây có một số ID thường gặp trong giao diện Firefox:
-:* <code>urlbar</code> – Thanh Địa chỉ<br>Không khuyên bỏ qua Thanh Địa chỉ, tại vì AVIM có ích thí dụ khi nhập các địa chỉ của bài URLs of [http://vi.wikipedia.org/wiki/Trang_Chính Wikipedia tiếng Việt]. Tuy nhiên, nên bỏ qua nó nếu đã bật lên tùy chọn <tt>network.IDN_show_punycode</tt> trong about:config.
+:* <code>urlbar</code> – Thanh Địa chỉ<br>Không khuyên bỏ qua Thanh Địa chỉ, tại vì AVIM có ích thí dụ khi nhập các địa chỉ của bài [http://vi.wikipedia.org/wiki/Trang_Chính Wikipedia tiếng Việt]. Tuy nhiên, nên bỏ qua nó nếu đã bật lên tùy chọn <tt>network.IDN_show_punycode</tt> trong about:config.
 :* <code>searchbar</code> – Thanh Tìm kiếm Web
 :* <code>FindToolbar</code> – Thanh Tìm kiếm (trong trang)
 : Còn trong Thunderbird:
