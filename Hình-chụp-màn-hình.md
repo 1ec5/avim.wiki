@@ -8,6 +8,11 @@ Firefox 29 trở lên không có thanh Tiện ích, nên AVIM tự động thêm
 
 * * * *
 
+![Tùy chỉnh](mac109 ff28 vi prefs.png)
+Một cửa sổ tùy chọn được truy cập qua about:addons cho phép tùy biến các tiểu tiết, thí dụ việc bỏ qua các hộp mật khẩu.
+
+* * * *
+
 ![Thanh tìm kiếm](mac109 ff29 en find.png)
 AVIM hoạt động ở tất cả mọi hộp văn bản trong ứng dụng, chẳng hạn thanh tìm kiếm trên trang.
 
