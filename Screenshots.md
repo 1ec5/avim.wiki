@@ -8,7 +8,7 @@ Firefox 29 and above no longer have an Add-on Bar, so AVIM automatically adds a 
 
 * * * *
 
-![Preferences](mac109 ff29 en tb.png)
+![Preferences](mac109 ff28 vi prefs.png)
 A preferences window, accessible from about:addons, makes it easy to customize the smallest details, like whether to ignore password fields.
 
 * * * *
