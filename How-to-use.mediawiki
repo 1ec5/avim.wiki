@@ -1,0 +1,90 @@
+Once you install the extension and restart Firefox, the Mixed input method is automatically enabled. To switch to a different input method, go to Edit ▸ Vietnamese Input or click on the panel labeled “Mixed” on the Add-on Bar. You can also use Ctrl+: and Ctrl+; (⌘: and ⌘; on the Mac) to cycle back and forth between the input methods. The input methods use the following key mappings:
+
+{|
+|+ '''Input methods in AVIM'''
+|-
+! rowspan="2" | Mark !! rowspan="2" | Example !! colspan="4" | Keys pressed
+|-
+! Telex !! VNI !! VIQR !! VIQR*
+|-
+! colspan="6" | Tone marks
+|-
+| Acute (''sắc'') || á || as || a1 || colspan="2" | a'
+|-
+| Grave (''huyền'') || à || af || a2 || colspan="2" | a`
+|-
+| Hook (''hỏi'') || ả || ar || a3 || colspan="2" | a?
+|-
+| Tilde (''ngã'') || ã || ax || a4 || colspan="2" | a~
+|-
+| Dot below (''nặng'') || ạ || aj || a5 || colspan="2" | a.
+|-
+! colspan="6" | Other diacritical marks
+|-
+| rowspan="3" | Circumflex (''mũ'') || â || aa || a6 || colspan="2" | a^
+|-
+| ê || ee || e6 || colspan="2" | e^
+|-
+| ô || oo || o6 || colspan="2" | o^
+|-
+| Horn (''móc'') || ơ || ow || o7 || o+ || o*
+|-
+| Breve (''trăng'') || ă || aw || a8 || colspan="2" | a(
+|-
+| Stroke (''gạch ngang'')¹ || đ || dd || d9 || colspan="2" | dd
+|-
+! colspan="6" | Special shortcuts
+|-
+| Escape a dead key || a. || colspan="2" | <b> </b> || colspan="2" | a\.²
+|-
+| rowspan="2" colspan="2" | Remove a diacritic || z || 0 || colspan="2" | -
+|-
+| colspan="4" | Shift+Backspace or ⇧⌫
+|}
+
+# Automatically transformed into the đồng sign when preceded immediately by a number (e.g., “1.000₫”).
+# To enter an actual backslash, use two backslashes (\\).
+
+As an example, here are the opening lines of the Vietnamese epic poem ''[http://en.wikipedia.org/wiki/The_Tale_of_Kieu Truyện Kiều]'':
+
+<blockquote>
+Trăm năm trong cõi người ta,<br>
+Chữ tài chữ mệnh khéo là ghét nhau<br>
+Trải qua một cuộc bể dâu,<br>
+Những điều trông thấy mà đau đớn lòng.<br>
+Lạ gì bỉ sắc tư phong<br>
+Trời xanh quen thói má hồng đánh ghen.
+</blockquote>
+
+And here are ways to type them in using the provided input methods (which can vary, since AVIM is so flexible with dead keys):
+
+; Telex
+    Trawm nawm trong coxi nguwowfi ta,
+    Chuux tafi chuwx meejnh kheso laf ghest nhau
+    Trari qua moojt cuoojc beer daau,
+    Nhuwxng ddieefu troong thaasy maaf ddau ddowsn lofng.
+    Laj gif bir sawsc tuw phong
+    Trowfi xanh quen thosi mas hoofng ddasnh ghen.
+; VNI
+    Tra8m na8m trong co4i ngu7o72i ta,
+    Chu74 ta2i chu72 me65nh khe1o la2 ghe1t nhau
+    Tra3i qua mo65t cuo65c be63 da6u,
+    Nhu74ng d9ie62u tro6ng tha61y ma2 d9au d9o71n lo2ng.
+    La5 gi2 bi3 sa81c tu7 phong
+    Tro71i xanh quen tho1i ma1 ho62ng d9a1nh ghen. 
+; VIQR
+    Tra(m na(m trong co~i ngu+o+`i ta,
+    Chu+~ ta`i chu+~ me^.nh khe'o la` ghe't nhau
+    Tra?i qua mo^.t cuo^.c be^? da^u,
+    Nhu+~ng ddie^`u tro^ng tha^'y ma` ddau ddo+'n lo`ng\.
+    La. gi` bi? sa('c tu+ phong
+    Tro+`i xanh quen tho'i ma' ho^`ng dda'nh ghen\. 
+; VIQR*
+    Tra(m na(m trong co~i ngu*o*`i ta,
+    Chu*~ ta`i chu*~ me^.nh khe'o la` ghe't nhau
+    Tra?i qua mo^.t cuo^.c be^? da^u,
+    Nhu*~ng ddie^`u tro^ng tha^'y ma` ddau ddo*'n lo`ng\.
+    La. gi` bi? sa('c tu* phong
+    Tro*`i xanh quen tho'i ma' ho^`ng dda'nh ghen\. 
+
+Try out typing with AVIM at the [http://www.1ec5.org/software/avim/demo.html test page].
