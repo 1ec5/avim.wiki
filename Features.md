@@ -20,7 +20,7 @@ Unlike other IME extensions for Firefox, AVIM **works everywhere**:
 * The extension also recognizes **every textbox in Firefox itself**, including those in built-in windows such as the Library, any window opened by an extension, and any dialog box that a webpage displays using JavaScript.
 * AVIM fully supports any webpage written in HTML, even full-fledged Web apps like **[Office Web Apps](http://office.microsoft.com/web-apps/)**.
 * AVIM is the only IME extension that supports the **[Microsoft Silverlight](http://www.microsoft.com/silverlight/)** plugin.
-* The extension supports a variety of applications besides Firefox, like the **[Nightingale](http://getnightingale.com/)** media player, **[Thunderbird](http://www.mozilla.org/en-US/thunderbird/)** e-mail client, and **[Komodo IDE](http://www.activestate.com/komodo-edit)** programming environment.
+* The extension supports a variety of applications besides Firefox, like the **[Nightingale](http://getnightingale.com/)** media player, **[Thunderbird](http://www.mozilla.org/en-US/thunderbird/)** e-mail client, and **[Komodo IDE](http://www.activestate.com/komodo-ide)** programming environment.
 
 AVIM goes through great lengths to bring you an experience **without surprises**:
 
