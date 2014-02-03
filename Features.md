@@ -27,7 +27,7 @@ AVIM goes through great lengths to bring you an experience **without surprises**
 * Any change to AVIM’s configuration is **immediately applied** to any Firefox windows you have open, and is automatically applied to any Firefox windows you open from that point on.
 * AVIM’s **keyboard shortcuts don’t interfere** with any of Firefox’s built-in shortcuts and also don’t interfere with shortcuts used by known extensions.
 * Textboxes **don’t scroll to the top or jump to the beginning** every time you add a diacritical mark, and the caret stays in place when you undo.
-* The preferences dialog box detects if the Mudim extension is also installed and turned on and offers to turn it off for you, **preventing conflicts** between the two extensions. AVIM doesn’t actually disable Mudim, but rather sets it to its Off mode.
+* The preferences dialog box detects if the [Mudim](https://addons.mozilla.org/en-US/firefox/addon/mudim/) extension is also installed and turned on and offers to turn it off for you, **preventing conflicts** between the two extensions. AVIM doesn’t actually disable Mudim, but rather sets it to its Off mode.
 * Similarly, a _**script monitor**_ automatically disables in-page IME scripts that could interfere with AVIM.
 * AVIM uses a completely standard user interface, so it **looks like part of Firefox**, no matter which Firefox theme you use.
 
