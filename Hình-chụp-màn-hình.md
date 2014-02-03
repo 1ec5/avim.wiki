@@ -14,4 +14,4 @@ AVIM hoạt động ở tất cả mọi hộp văn bản trong ứng dụng, ch
 * * * *
 
 ![Thanh tìm kiếm](mac109 ff29 en owa.png)
-AVIM cũng tương thích với nhiều ứng dụng Web, chẳng hạn Office Web Apps.
+AVIM cũng tương thích với nhiều ứng dụng Web, chẳng hạn các Ứng dụng Web của Office.
