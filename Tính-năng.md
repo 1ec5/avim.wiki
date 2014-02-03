@@ -24,11 +24,11 @@ Không giống những bộ gõ khác có sẵn để cài đặt trong Firefox,
 
 AVIM cố gắng hoạt động một cách dễ hiểu, **không làm bạn trật bước**:
 
-    Khi nào thay đổi tùy chỉnh của AVIM, thay đổi đó được **áp dụng ngay** ở các cửa sổ Firefox đã mở lên, và được tự động áp dụng vào cửa sổ Firefox nào mà bạn mở lên từ lúc đó.
-    Các phím tắt của AVIM’s không những **không có xung đột với** các phím tắt mặc định của Firefox, mà còn tránh khỏi các phím tắt của nhiều phần mở rộng.
-    Các hộp văn bản **không cuộn lên trên hay nhảy lại đầu dòng** mỗi lần thêm dấu, và con nháy đứng yên khi bạn hoàn tác.
-    Hộp thoại tùy chỉnh của phiên bản mới nhận ra khi phần mở rộng [Mudim](https://addons.mozilla.org/vi/firefox/addon/mudim/) cũng được cài đặt và bật lên và có nút để dễ tắt nó, để **tránh sự xung đột**. AVIM không vô hiệu hóa cả phần mở rộng Mudim mà chỉ chuyển nó qua chế độ Tắt.
-    Tương tự, _**bộ giám sát kịch bản**_ của phần mở rộng tự động tắt các kịch bản (_script_) cung cấp bộ gõ được nhúng vào trang mà có thể xung đột với AVIM.
-    AVIM có giao diện chuẩn hoàn toàn, nên nó **có vẻ như một phần có sẵn trong Firefox**, bất chấp bạn chuyển qua giao diện (_theme_) nào trong Firefox.
+* Khi nào thay đổi tùy chỉnh của AVIM, thay đổi đó được **áp dụng ngay** ở các cửa sổ Firefox đã mở lên, và được tự động áp dụng vào cửa sổ Firefox nào mà bạn mở lên từ lúc đó.
+* Các phím tắt của AVIM’s không những **không có xung đột với** các phím tắt mặc định của Firefox, mà còn tránh khỏi các phím tắt của nhiều phần mở rộng.
+* Các hộp văn bản **không cuộn lên trên hay nhảy lại đầu dòng** mỗi lần thêm dấu, và con nháy đứng yên khi bạn hoàn tác.
+* Hộp thoại tùy chỉnh của phiên bản mới nhận ra khi phần mở rộng [Mudim](https://addons.mozilla.org/vi/firefox/addon/mudim/) cũng được cài đặt và bật lên và có nút để dễ tắt nó, để **tránh sự xung đột**. AVIM không vô hiệu hóa cả phần mở rộng Mudim mà chỉ chuyển nó qua chế độ Tắt.
+* Tương tự, _**bộ giám sát kịch bản**_ của phần mở rộng tự động tắt các kịch bản (_script_) cung cấp bộ gõ được nhúng vào trang mà có thể xung đột với AVIM.
+* AVIM có giao diện chuẩn hoàn toàn, nên nó **có vẻ như một phần có sẵn trong Firefox**, bất chấp bạn chuyển qua giao diện (_theme_) nào trong Firefox.
 
 [So với Mudim và AVIM cho Chrome](http://avim.1ec5.org/compare.html) thì AVIM rõ ràng là công cụ gõ tiếng Việt đầy đủ nhất trong dạng phần mở rộng.
