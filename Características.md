@@ -20,7 +20,7 @@ No como los otros IMEs en forma extensión, AVIM **funciona en todas partes** de
 * Esta extensión también reconoce **cada caja de texto en Firefox en sí**, incluyendo las en las ventanas estándares como el Catálogo (previamente se llama Organizador de Marcadores), cualquiera ventana que una extensión abra, y cualquiera caja de diálogo que una página Web mostre usando JavaScript.
 * AVIM apoya completamente cualquiera página Web escrito en HTML, aún las aplicaciónes Web completas como **[Office Web Apps](http://office.microsoft.com/es-ES/web-apps/)**.
 * AVIM es el único extensión de método de entrada que apoya el plugin **[Microsoft Silverlight](http://www.microsoft.com/silverlight/)**.
-* Esta extensión apoya más aplicaciones como el reproductor multimedia **[Nightingale](http://getnightingale.com/)**, el cliente de correo electrónico **[Thunderbird](http://www.mozilla.org/es-ES/thunderbird/)**, y el programa informático **[Komodo IDE](http://www.activestate.com/komodo-edit)**.
+* Esta extensión apoya más aplicaciones como el reproductor multimedia **[Nightingale](http://getnightingale.com/)**, el cliente de correo electrónico **[Thunderbird](http://www.mozilla.org/es-ES/thunderbird/)**, y el programa informático **[Komodo IDE](http://www.activestate.com/komodo-ide)**.
 
 AVIM hace lo imposible por traerte una experiencia **sin sorprezas**:
 
