@@ -9,3 +9,4 @@ English | Español | Tiếng Việt
 [Typing in Vietnamese](Typing in Vietnamese) | [Entrada en vietnamita](Entrada en vietnamita) | [Cách gõ tiếng Việt](Cách gõ tiếng Việt)
 [Customization](Customization) | [Personalización](Personalización) | [Cách tùy biến](Cách tùy biến)
 [Feature comparison](http://avim.1ec5.org/en/compare.html) | | [So sánh tính năng](http://avim.1ec5.org/compare.html)
+[Test drive](http://www.1ec5.org/software/avim/demo.html) | | [Gõ thử](http://www.1ec5.org/software/avim/demo.vi.html)
