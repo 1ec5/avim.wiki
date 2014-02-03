@@ -8,6 +8,11 @@ Firefox 29 and above no longer have an Add-on Bar, so AVIM automatically adds a 
 
 * * * *
 
+![Preferences](mac109 ff29 en tb.png)
+A preferences window, accessible from about:addons, makes it easy to customize the smallest details, like whether to ignore password fields.
+
+* * * *
+
 ![Find bar](mac109 ff29 en find.png)
 AVIM works in every text box in the application, including the in-page find bar.
 
