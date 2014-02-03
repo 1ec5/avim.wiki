@@ -12,7 +12,7 @@ Phần mở rộng có **giao diện đầy đủ**, để cho bạn điều khi
 * Một trình đơn rất giống dưới **trình đơn Chỉnh sửa**, **trình đơn Firefox** (Windows), và **trình đơn Customize and Control Firefox** cho phép chuyên biệt AVIM một cách dễ dàng ngay cả khi bạn giấu nút hoặc cả Thanh Tiện ích.
 * **Hộp thoại tùy chỉnh** có sẵn từ cửa sổ Tiện ích (Công cụ ▸ Các Tiện ích), ở đấy bạn có thể thiết lập các chi tiết của AVIM.
 * Vài **phím tắt** để bạn khỏi cần với tay tới chuột. Có thể bật hay tắt AVIM dễ dàng dùng khoản Bật trong trình đơn, hoặc bằng cách bấm Ctrl+Alt+V (⌥⌘V trên Mac). Phím tắt này rất tiện khi cần nhập những từ ngoại ngữ hay mã nguồn vào trang Web.
-* AVIM có sẵn trong **sáu thứ tiếng** – Anh, Bồ Đào Nha, Đức, Hà Lan, Tây Ban Nha, Việt – cả ba được cài đặt cùng lúc. Phần mở rộng tự động nhận ra ngôn ngữ giao diện để hợp với bản dịch Firefox đang được sử dụng; nếu AVIM không có sẵn trong ngôn ngữ của Firefox, nó sử dụng tiếng Anh mặc định.
+* AVIM có sẵn trong **bảy thứ tiếng** – Anh, Bồ Đào Nha, Đức, Hà Lan, Tây Ban Nha, Trung giản thể, Việt – cả ba được cài đặt cùng lúc. Phần mở rộng tự động nhận ra ngôn ngữ giao diện để hợp với bản dịch Firefox đang được sử dụng; nếu AVIM không có sẵn trong ngôn ngữ của Firefox, nó sử dụng tiếng Anh mặc định.
 
 Không giống những bộ gõ khác có sẵn để cài đặt trong Firefox, AVIM **hoạt động mọi lúc mọi nơi**:
 
