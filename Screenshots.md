@@ -1,0 +1,17 @@
+![Add-on Bar](mac109 ff28 vi status.png)
+An Add-on Bar button lets you control AVIM’s basic options. It tells you the current input method; when AVIM is off, the input method name is crossed out.
+
+* * * *
+
+![Toolbar](mac109 ff29 en tb.png)
+Firefox 29 and above no longer have an Add-on Bar, so AVIM automatically adds a button to the toolbar.
+
+* * * *
+
+![Find bar](mac109 ff29 en find.png)
+AVIM works in every text box in the application, including the in-page find bar.
+
+* * * *
+
+![Thanh tìm kiếm](mac109 ff29 en owa.png)
+AVIM is also compatible with many Web applications, such as Office Web Apps.
