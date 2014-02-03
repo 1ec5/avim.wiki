@@ -13,10 +13,10 @@ Puedes instalar AVIM en las aplicaciones siguientes:
 ### Ya no apoyados
 
 * [Fennec / Firefox Móvil](http://www.mozilla.org/es-ES/mobile/) 0.7–4.0b3
-* [Flock](http://www.flock.com/) 1.2–2.6
 
 ### Retirados
 
+* [Flock](http://www.flock.com/) 1.2–2.6
 * [Mozilla Prism](https://mozillalabs.com/en-US/prism/) 0.9+
 * [Songbird](https://en.wikipedia.org/wiki/Songbird_%28software%29) 0.2.5+
 * [Eudora OSE](https://wiki.mozilla.org/Eudora_Releases)
