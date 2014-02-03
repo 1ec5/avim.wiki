@@ -15,7 +15,7 @@ Các tùy chọn có sẵn:
 :* <code>searchbar</code> – Thanh Tìm kiếm Web
 :* <code>FindToolbar</code> – Thanh Tìm kiếm (trong trang)
 : Còn trong Thunderbird:
-:* <code>ColorInput</code> – hộp màu tùy biến, các hộp thoại Màu Văn bản và Màu Nền Khối, cửa sổ Soạn thảo<br>Nếu bạn sử dụng Telex, có lẽ muốn chặn mình khỏi nhập dấu thay vì mã hệ thập lục phân (chẳng hạn #èfe thay vì #efefef).
+:* <code>ColorInput</code> – hộp màu tùy biến, các hộp thoại Màu Văn bản và Màu Nền Khối, cửa sổ Soạn thảo<br>Nếu bạn sử dụng Telex, có lẽ muốn chặn mình khỏi nhập dấu thay vì mã hệ thập lục phân (chẳng hạn <code>#èfe</code> thay vì <code>#efefef</code>).
 : Tùy chọn này có ID là <tt>extensions.avim.ignoredFieldIds</tt>.
 ; Kiểu gõ
 : Chọn kiểu gõ để áp dụng vào các phím được bấm. Theo mặc định, nó là Tổng hợp. Tùy chọn này có ID là <tt>extensions.avim.method</tt>, và giá trị trong công cụ about:config có thể là:
