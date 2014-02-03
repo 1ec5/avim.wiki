@@ -5,4 +5,5 @@ English | Español | Tiếng Việt
 [Screenshots](Screenshots) | [Capturas de pantalla](Capturas de pantalla) | [Hình chụp màn hình](Hình chụp màn hình)
 [System requirements](System requirements) | [Requisitos del sistema](Requisitos del sistema) | [Yêu cầu hệ thống](Yêu cầu hệ thống)
 [Typing in Vietnamese](Typing in Vietnamese) | [Entrada en vietnamita](Entrada en vietnamita) | [Cách gõ tiếng Việt](Cách gõ tiếng Việt)
+[Customization](Customization) | [Personalización](Personalización) | [Cách tùy biến](Cách tùy biến)
 [Feature comparison](http://avim.1ec5.org/en/compare.html) | | [So sánh tính năng](http://avim.1ec5.org/compare.html)
