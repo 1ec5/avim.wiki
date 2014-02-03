@@ -27,7 +27,7 @@ AVIM hace lo imposible por traerte una experiencia **sin sorprezas**:
 * Cualquier cambio de la configuración de AVIM es **aplicado inmediatamente** en cualesquiera ventana abierto de Firefox, y es aplicado automáticamente en cualesquiera ventana de Firefox que abras en el futuro.
 * **Los atajos de teclado no se entremeten** con cualquier de los atajos estándares de Firefox y también no se entremeten con los de cualesquiera extensiones conocidas.
 * Las cajas de texto **no desplace arriba o a la izquierda** cada vez que añadas un signo diacrítico, y el cursor se queda cuando deshaces.
-* La caja de diálogo de preferencias detecta si la extensión Mudim también es instalada y activada y ofrece apagarla para tí, **previniendo los conflictos** entre las dos extensiones. De hecho, AVIM no desactiva Mudim, sino la cambia al modo Apagada.
+* La caja de diálogo de preferencias detecta si la extensión [Mudim](https://addons.mozilla.org/es-ES/firefox/addon/mudim/) también es instalada y activada y ofrece apagarla para tí, **previniendo los conflictos** entre las dos extensiones. De hecho, AVIM no desactiva Mudim, sino la cambia al modo Apagada.
 * Asimismo, un _**monitor de scripts**_ automáticamente desactiva los editores de método de entrada en forma script dentro de las páginas Web que pueden entremeterse con AVIM.
 * AVIM usa una interfaz de usuario completamente estándar, así que **parece como una parte de Firefox**, no importa cual tema usas en Firefox.
 
