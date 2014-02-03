@@ -13,10 +13,10 @@ AVIM can be installed into the following applications:
 ### No longer supported
 
 * [Fennec / Firefox Mobile](http://www.mozilla.org/en-US/mobile/) 0.7–4.0b3
-* [Flock](http://www.flock.com/) 1.2–2.6
 
 ### Discontinued
 
+* [Flock](http://www.flock.com/) 1.2–2.6
 * [Mozilla Prism](https://mozillalabs.com/en-US/prism/) 0.9+
 * [Netscape Navigator](http://sillydog.org/narchive/ns9.php) 9
 * [Netscape Messenger](https://en.wikipedia.org/wiki/Netscape_Messenger_9) 9
