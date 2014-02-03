@@ -13,5 +13,5 @@ AVIM works in every text box in the application, including the in-page find bar.
 
 * * * *
 
-![Thanh tìm kiếm](mac109 ff29 en owa.png)
+![Office Web Apps](mac109 ff29 en owa.png)
 AVIM is also compatible with many Web applications, such as Office Web Apps.
