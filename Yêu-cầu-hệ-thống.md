@@ -13,10 +13,10 @@ Bạn có thể cài đặt AVIM vào các ứng dụng sau:
 ### Không còn được hỗ trợ
 
 * [Fennec / Firefox Di động](http://www.mozilla.org/en-US/mobile/) 0.7–4.0b3
-* [Flock](http://www.flock.com/) 1.2–2.6
 
 ### Đã ngừng phát triển
 
+* [Flock](http://www.flock.com/) 1.2–2.6
 * [Mozilla Prism](https://mozillalabs.com/en-US/prism/) 0.9+
 * [Netscape Navigator](http://sillydog.org/narchive/ns9.php) 9
 * [Netscape Messenger](https://en.wikipedia.org/wiki/Netscape_Messenger_9) 9
