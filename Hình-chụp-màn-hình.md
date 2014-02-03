@@ -1,0 +1,11 @@
+![Thanh Tiện ích](mac109 ff28 vi status.png)
+Nút nhỏ trên thanh Tiện ích cho phép thay đổi các tùy chọn cơ bản của AVIM. Nút cho biết kiểu gõ hiện tại; khi AVIM được tắt, tên kiểu gõ này được gạch ngang.
+
+![Thanh công cụ](mac109 ff29 en tb.png)
+Trong Firefox 29 không còn thanh Tiện ích, nên AVIM tự động thêm nút vào thanh công cụ.
+
+![Thanh tìm kiếm](mac109 ff29 en find.png)
+AVIM hoạt động ở tất cả mọi hộp văn bản trong ứng dụng, chẳng hạn thanh tìm kiếm trên trang.
+
+![Thanh tìm kiếm](mac109 ff29 en owa.png)
+AVIM cũng tương thích với nhiều ứng dụng Web, chẳng hạn Office Web Apps.
