@@ -1,0 +1,42 @@
+Theo mặc định, kiểu gõ Tổng hợp nhận các kiểu gõ Telex và VNI. Có thể thiết lập kiểu gõ Tổng hợp, cũng như một số tùy chỉnh khác, dùng cửa sổ tùy chọn của AVIM (được truy cập qua about:addons).
+
+Các tùy chọn có sẵn:
+
+; Bật lên AVIM để gõ tiếng Việt
+: Nếu được chọn, AVIM được bật lên. Nếu không, nó được tắt, tức là có thể gõ như thể là phần mở rộng chưa được cài. Theo mặc định, nó được đánh dấu (bật). Tùy chọn này có ID là <tt>extensions.avim.enabled</tt>.
+; Ngoại trừ
+: Nút này mở hộp thoại Danh sách đen chứa một danh sách các ID hộp văn bản (không phân biệt chữ hoa chữ thường). Các hộp văn bản có ID trong danh sách này bị AVIM bỏ qua. Theo mặc định, danh sách có các ID sau:
+:* <code>colorzilla-textbox-hex</code> – hộp mã màu hệ thập lục phân, phần mở rộng [http://www.iosart.com/firefox/colorzilla/ ColorZilla]
+:* <code>email</code> và <code>e-mail</code> – vì rất ít khi địa chỉ thư điện tử có ký tự không thuộc ASCII
+:* <code>TextboxEval</code> – thanh Mã nguồn, Bảng kiểm soát Lỗi
+:* <code>tx_tagName</code> – hộp Tên Thẻ, hộp thoại Chèn Nốt, Trình Kiểm tra DOM<br>Rất ít khi tên thẻ có ký tự không thuộc ASCII
+: Đây có một số ID thường gặp trong giao diện Firefox:
+:* <code>urlbar</code> – Thanh Địa chỉ<br>Không khuyên bỏ qua Thanh Địa chỉ, tại vì AVIM có ích thí dụ khi nhập các địa chỉ của bài URLs of [http://vi.wikipedia.org/wiki/Trang_Chính Wikipedia tiếng Việt]. Tuy nhiên, nên bỏ qua nó nếu đã bật lên tùy chọn <tt>network.IDN_show_punycode</tt> trong about:config.
+:* <code>searchbar</code> – Thanh Tìm kiếm Web
+:* <code>FindToolbar</code> – Thanh Tìm kiếm (trong trang)
+: Còn trong Thunderbird:
+:* <code>ColorInput</code> – hộp màu tùy biến, các hộp thoại Màu Văn bản và Màu Nền Khối, cửa sổ Soạn thảo<br>Nếu bạn sử dụng Telex, có lẽ muốn chặn mình khỏi nhập dấu thay vì mã hệ thập lục phân (chẳng hạn #èfe thay vì #efefef).
+: Tùy chọn này có ID là <tt>extensions.avim.ignoredFieldIds</tt>.
+; Kiểu gõ
+: Chọn kiểu gõ để áp dụng vào các phím được bấm. Theo mặc định, nó là Tổng hợp. Tùy chọn này có ID là <tt>extensions.avim.method</tt>, và giá trị trong công cụ about:config có thể là:
+:# Tổng hợp
+:# Telex
+:# VNI
+:# VIQR
+:# VIQR*
+; Tùy biến
+: Khi nào kiểu gõ Tổng hợp được chọn, nút Tùy biến được kích hoạt. Một hộp thoại riêng nổi lên khi bấm nút này. Tùy chọn nào trong hộp thoại này được chọn có nghĩa là các phím của kiểu gõ đó sẽ được nhận bởi kiểu gõ Tổng hợp. Theo mặc định, Telex và VNI đóng góp vào kiểu gõ Tổng hợp. Các tùy chọn này có ID bắt đầu với <tt>extensions.avim.auto</tt>.
+; Khi nào gặp từ không theo quy tắc chính tả tiếng Việt…
+: Nếu “Chèn ký tự gốc của phím” được chọn, AVIM đại khái là bộ kiểm tra chính tả. Hãy dùng làm thí dụ một từ không tuân theo các quy tắc chính tả tiếng Việt – thường có nghĩa là nó là một từ hay tên ngoại ngữ. Nếu bạn sử dụng kiểu gõ Telex, <code>as</code> thường cho ra “á”, nhưng nếu tùy chọn này được chọn và bạn nhập vào <code>Washington</code>, bạn sẽ thấy “Washington”; nếu “Cứ bỏ dấu vào từ” được chọn, bạn sẽ thấy “Wáhington”. Theo mặc định, các ký tự gốc được chèn. Tùy chọn này có ID là <tt>extensions.avim.ignoreMalformed</tt>.
+; Trừ đằng sau những kiểu chính tả không chuẩn
+: Nếu được chọn, AVIM cho phép bỏ dấu trên các từ bắt đầu với “dz” (đồng âm với “d”) hoặc “f” (đồng âm với “ph”), ngay cả khi bắt buộc các quy tắc chính tả. Những cách đánh vần này thường không được chấp nhận, nhưng thường gặp nó tại những diễn đàn trực tuyến. Tùy chọn này cũng cho phép cách viết tắt “Nguyễn” là “Ng̃”. Theo mặc định, nó không được chọn (không cho phép). Nó có ID là <tt>extensions.avim.informal</tt>.
+; Khi nào gặp hai nguyên âm ở cuối từ, bỏ dấu vào…
+: Nếu “Nguyên âm đằng trước” được chọn, AVIM chắc chắn bỏ dấu kiểu cũ, tức là xo'a và xoa' đều cho ra xóa (khi sử dụng kiểu gõ VIQR). Nếu “Nguyên âm đằng sau” được chọn, AVIM bỏ dấu kiểu mới, tức là cả hai đều cho ra xoá. Mặc định là kiểu cũ. Tùy chọn này có ID là <tt>extensions.avim.oldAccents</tt>.
+; Tắt các bộ gõ do trang Web cung cấp
+: Nếu được chọn, bộ giám sát kịch bản được bật lên. Ngay khi bạn gõ vào trang Web, phần mở rộng tự động tắt kịch bản bộ gõ nào được nhúng vào trang đó mà có thể xung đột với AVIM. Theo mặc định, tùy chọn này được chọn, nên các kịch bản [http://sourceforge.net/projects/rhos AVIM/HIM], Bàn phím Ảo của Google, [http://code.google.com/p/mudim/ Mudim], [http://mvietx.org/ MViet], [http://vietdev.sourceforge.net/jscript/viettyping/ VietTyping], và VietUni bị tắt. Tùy chọn này có ID là <tt>extensions.avim.scriptMonitor.enabled</tt>.
+; Thiết lập
+: Nút này mở một hộp thoại riêng cho phép chọn các kịch bản để tắt tự động. Bộ giám sát kịch bản có khả năng tắt các kịch bản sau: AVIM/HIM, [http://xvnkb.sourceforge.net/chim/ CHIM], Mudim, MViet, [http://www.milresh.com/duc/old/vime/vietime.html VietIMEW], VietTyping, VietUni, và [//github.com/tiendung/vinova/tree/master Vinova]. Bạn có thể chọn các kịch bản để tắt dùng các tùy chọn còn lại mà có ID bắt đầu với <tt>extensions.avim.scriptMonitor</tt>.
+; Bỏ qua các hộp mật khẩu
+: Nếu không được chọn, AVIM cho phép bỏ dấu vào mật khẩu, trong cả trang Web cả giao diện chương trình. Theo mặc định, tùy chọn này được chọn (mặc định không có dấu). Tùy chọn này ID là <tt>extensions.avim.passwords</tt>. Hãy cẩn thận khi sử dụng mật khẩu có dấu tại trang Web: trang đó có thể không biết xử lý các mật khẩu Unicode đúng kiểu; ngoài ra, có thể không gõ đúng mật khẩu được khi nào sử dụng máy tính khác.
+; Hiện trong Thanh Tiện ích
+: Nếu được chọn, Thanh Tiện ích hiện nút của AVIM; nếu không, nó được ẩn. Theo mặc định, tùy chọn này được chọn (hiển thị). Tùy chọn này có ID là <tt>extensions.avim.statusBarPanel</tt>.
