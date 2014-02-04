@@ -1,3 +1,5 @@
+'''English''' | [[Entrada en vietnamita|Español]] | [[Cách gõ tiếng Việt|Tiếng Việt]]
+
 Once you install the extension and restart Firefox, the Mixed input method is automatically enabled. To switch to a different input method, go to Edit ▸ Vietnamese Input or click on the panel labeled “Mixed” on the Add-on Bar. You can also use Ctrl+: and Ctrl+; (⌘: and ⌘; on the Mac) to cycle back and forth between the input methods. The input methods use the following key mappings:
 
 {|
