@@ -1,3 +1,5 @@
+[English](Features) | **Español** | [Tiếng Việt](Tính năng)
+
 La extensión AVIM te trae las **conveniencias modernas** de teclear vietnamita con uno de los editores de método de entrada vietnamitas más rápido, con más funciones:
 
 * AVIM apoya **cuatro métodos de entrada estándares** (Telex, VNI, y dos variedades de VIQR), así como un método “Mixto” por defecto, que es una combinación de Telex y VNI.
