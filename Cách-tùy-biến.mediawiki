@@ -1,3 +1,5 @@
+[[Customization|English]] | [[Personalización|Español]] | '''Tiếng Việt'''
+
 Theo mặc định, kiểu gõ Tổng hợp nhận các kiểu gõ Telex và VNI. Có thể thiết lập kiểu gõ Tổng hợp, cũng như một số tùy chỉnh khác, dùng cửa sổ tùy chọn của AVIM (được truy cập qua about:addons).
 
 Các tùy chọn có sẵn:
