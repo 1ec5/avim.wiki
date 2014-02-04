@@ -1,3 +1,5 @@
+**English** | [Español](Capturas de pantalla) | [Tiếng Việt](Hình chụp màn hình)
+
 ![Add-on Bar](mac109 ff28 vi status.png)
 An Add-on Bar button lets you control AVIM’s basic options. It tells you the current input method; when AVIM is off, the input method name is crossed out.
 
