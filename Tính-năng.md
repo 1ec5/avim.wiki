@@ -1,3 +1,5 @@
+[English](Features) | [Español](Características) | **Tiếng Việt**
+
 Phần mở rộng AVIM cho phép bạn đánh máy trong tiếng Việt **một cách hiện đại** do một trong những bộ gõ tiếng Việt nhanh nhẹn và đầy đủ nhất:
 
 * AVIM hỗ trợ **bốn kiểu gõ chuẩn** (Telex, VNI, và hai kiểu VIQR), cũng như kiểu gõ “Tổng hợp” mặc định, tức là tổng hợp Telex và VNI.
