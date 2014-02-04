@@ -1,3 +1,5 @@
+[[Typing in Vietnamese|English]] | [[Entrada en vietnamita|Español]] | '''Tiếng Việt'''
+
 Sau khi bạn cài đặt phần mở rộng và khởi động lại Firefox, kiểu gõ Tổng hợp được tự động bật lên. Để đổi thành kiểu gõ khác, hãy vào trình đơn Chỉnh sửa ▸ Gõ Tiếng Việt hoặc nhấn vào nút đề “Tổng hợp” trên Thanh Tiện ích. Cũng có thể bấm Ctrl+: và Ctrl+; (⌘: và ⌘; trong Mac) để chuyển qua lại các kiểu gõ. Các kiểu gõ dùng các phím sau:
 
 {|
