@@ -1,3 +1,5 @@
+[English](Screenshots) | [Español](Capturas de pantalla) | **Tiếng Việt**
+
 ![Thanh Tiện ích](mac109 ff28 vi status.png)
 Nút nhỏ trên thanh Tiện ích cho phép thay đổi các tùy chọn cơ bản của AVIM. Nút cho biết kiểu gõ hiện tại; khi AVIM được tắt, tên kiểu gõ này được gạch ngang.
 
