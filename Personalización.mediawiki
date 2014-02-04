@@ -1,3 +1,5 @@
+[[Customization|English]] | '''Español''' | [[Cách tùy biến|Tiếng Việt]]
+
 Por defecto, el método de entrada Mixto permitir dos métodos verdaderos: Telex y VNI. Puedes cambiar este funcionamiento, así como varias más opciones, usando la caja de diálogo de preferencias de AVIM, que puedes acceder por about:addons.
 
 Las opciones disponibles son:
