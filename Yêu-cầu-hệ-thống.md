@@ -1,3 +1,5 @@
+[English](System requirements) | [Español](Requisitos del sistema) | **Tiếng Việt**
+
 Bạn có thể cài đặt AVIM vào các ứng dụng sau:
 
 * [Mozilla Firefox](http://www.mozilla.org/vi/firefox/) 2.0+
