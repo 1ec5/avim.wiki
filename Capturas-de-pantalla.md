@@ -1,3 +1,5 @@
+[English](Screenshots) | **Español** | [Tiếng Việt](Hình chụp màn hình)
+
 ![Barra de Complementos](mac109 ff28 vi status.png)
 Un botón en la Barra de Complementos te permite configurar las opciones básicas de AVIM. El botón indica el método de entrada actual; cuando AVIM está apagado, el nombre del método de entrada actual es tachado.
 
