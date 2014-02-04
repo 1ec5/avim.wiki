@@ -1,3 +1,5 @@
+'''English''' | [[Personalización|Español]] | [[Cách tùy biến|Tiếng Việt]]
+
 By default, the Mixed input method accepts both the Telex and VNI input methods. You can change this behavior, as well as several other options, using AVIM’s preferences dialog box, accessible through about:addons.
 
 The available options are:
