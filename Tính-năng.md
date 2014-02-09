@@ -20,7 +20,7 @@ Không giống những bộ gõ khác có sẵn để cài đặt trong Firefox,
 
 * AVIM nhận ra **mỗi hộp văn bản trong mỗi trang Web** mà bạn mở lên. (Tuy nhiên, AVIM bỏ qua các hộp mật khẩu theo mặc định.)
 * Phần mở rộng này cũng nhận ra **bất cứ mọi hộp văn bản trong Firefox**, bao gồm các hộp trong cửa sổ chuẩn như Lưu trữ (trước đây gọi là Trình Quản lý Đánh dấu), cửa sổ do phần mở rộng nào đó mở, và hộp thoại này mà trang Web hiển thị dùng JavaScript.
-* AVIM hỗ trợ đầy đủ bất cứ trang Web nào được viết bằng HTML, ngay cả các ứng dụng Web đủ có như các **[Ứng dụng Web cho Office](http://office.microsoft.com/vi-VN/web-apps/)** y **[iCloud](http://www.icloud.com/)**.
+* AVIM hỗ trợ đầy đủ bất cứ trang Web nào được viết bằng HTML, ngay cả các ứng dụng Web đủ có như các **[Ứng dụng Web cho Office](http://office.microsoft.com/vi-VN/web-apps/)** và **[iCloud](http://www.icloud.com/)**.
 * AVIM là phần mở rộng bộ gõ duy nhất hỗ trợ phần bổ trợ **[Microsoft Silverlight](http://www.microsoft.com/silverlight/)**.
 * Phần mở rộng còn hỗ trợ các ứng dụng khác như trình chơi nhạc **[Nightingale](http://getnightingale.com/)**, chương trình thư điện tử **[Thunderbird](http://www.mozilla.org/vi/thunderbird/)**, và môi trường lập trình **[Komodo IDE](http://www.activestate.com/komodo-ide)**.
 
