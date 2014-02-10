@@ -89,4 +89,4 @@ Và sau đây có những cách gõ đoạn này dùng các kiểu gõ trong AVI
     La. gi` bi? sa('c tu* phong
     Tro*`i xanh quen tho'i ma' ho^`ng dda'nh ghen\. 
 
-Hãy thử gõ dùng AVIM tại [http://www.1ec5.org/software/avim/demo.vi.html trang thử].
+Hãy thử gõ dùng AVIM tại [http://avim.1ec5.org/demo.html trang thử].
