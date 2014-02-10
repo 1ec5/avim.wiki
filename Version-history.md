@@ -1,3 +1,5 @@
+**English** | [Español](Historia de las versiones) | [Tiếng Việt](Lịch sử phiên bản)
+
 ### Version <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (Saturday, March 5<sup>th</sup>, 2011)
 
 * Restored support for Firefox 2 after over two years. (Welcome back, Windows 98 users!) Older versions of other Mozilla-based applications are now supported too.
