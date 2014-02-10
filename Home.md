@@ -10,3 +10,4 @@ English | Español | Tiếng Việt
 [Customization](Customization) | [Personalización](Personalización) | [Cách tùy biến](Cách tùy biến)
 [Feature comparison](http://avim.1ec5.org/en/compare.html) | | [So sánh tính năng](http://avim.1ec5.org/compare.html)
 [Test drive](http://avim.1ec5.org/en/demo.html) | | [Gõ thử](http://avim.1ec5.org/demo.html)
+[English](Version history) | [Español](Historia de las versiones) | [Tiếng Việt](Lịch sử phiên bản)
