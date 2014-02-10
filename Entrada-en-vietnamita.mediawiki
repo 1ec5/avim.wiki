@@ -89,4 +89,4 @@ Y aquí tiene las maneras de entrarlas usando los métodos de entrada disponible
     La. gi` bi? sa('c tu* phong
     Tro*`i xanh quen tho'i ma' ho^`ng dda'nh ghen\.
 
-Prueba teclear con AVIM en la [http://www.1ec5.org/software/avim/demo.html página de pruebas].
+Prueba teclear con AVIM en la [http://avim.1ec5.org/demo.html página de pruebas].
