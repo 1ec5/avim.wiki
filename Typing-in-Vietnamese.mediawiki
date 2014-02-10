@@ -89,4 +89,4 @@ And here are ways to type them in using the provided input methods (which can va
     La. gi` bi? sa('c tu* phong
     Tro*`i xanh quen tho'i ma' ho^`ng dda'nh ghen\. 
 
-Try out typing with AVIM at the [http://www.1ec5.org/software/avim/demo.html test page].
+Try out typing with AVIM at the [http://avim.1ec5.org/en/demo.html test page].
