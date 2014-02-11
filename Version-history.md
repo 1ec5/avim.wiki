@@ -1,5 +1,29 @@
 **English** | [Español](Historia de las versiones) | [Tiếng Việt](Lịch sử phiên bản)
 
+Notes about versioning:
+* Until version 20061001, the version number indicated the extension’s release date.
+* Starting with the 20080224._x_ series, the first part indicated the version of avim.js that the extension was based on, while the remaining version part indicates the version of the extension itself, expressed as a Subversion revision number.
+* Starting with version 20080728.523, the second version part no longer indicates a Subversion revision number, now that AVIM has moved to a Git repository.
+
+### Version 20080728.523 (TBA)
+
+* Added a Vietnamese Input menu under the Firefox menu (Windows and Linux).
+* Consolidated the various toolbar buttons into a single toolbar button that resembles the status bar panel. When upgrading to Firefox 29, this button is automatically added to the toolbar.
+* You can now toggle AVIM by pressing Ctrl twice in a row (⌃⌃ on the Mac), just like in AVIM for Chrome. AVIM plays a faint sound to alert you that it has been toggled. To adjust the volume, go to AVIM’s entry in about:addons and click Preferences.
+* Firefox Sync can now keep AVIM preferences synchronized across different installations of Firefox and Firefox Mobile.
+* Fixed an issue in rich text controls where selecting text and pressing Backspace would delete one character too many.
+* Added a Brazilian Portuguese localization by Mauro José da Silva.
+* Added a Simplified Chinese localization by Wang.H.K.
+* Added support for [iCloud](http://www.icloud.com/).
+* Added support for Komodo Edit 8.x.
+* Added support for Silverlight 4 and above.
+* Added support for Eclipse’s [Orion](http://www.eclipse.org/orion/) editor.
+* Added support for [Ymacs](http://www.ymacs.org/), an emacs-style code editor.
+* Removed support for 280 Slides, which has gone offline.
+* The Script Monitor can now disable the Virtual Keyboard features at Google Tiếng Việt and Google Việt Nam.
+* Fixed an issue in the Ace editor that in some cases caused the current line to be executed as unprivileged JavaScript code.
+* Adopted the Silvermel version of the AVIM logo as the extension icon.
+
 ### Version <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (Saturday, March 5<sup>th</sup>, 2011)
 
 * Restored support for Firefox 2 after over two years. (Welcome back, Windows 98 users!) Older versions of other Mozilla-based applications are now supported too.
