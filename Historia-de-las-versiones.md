@@ -1,5 +1,29 @@
 [English](Version history) | **Español** | [Tiếng Việt](Lịch sử phiên bản)
 
+Unas notas sobre los números de las versiones:
+* Hasta que la versión 20061001, el número de la versión indicó la fecha de lanzamiento de la extensión.
+* De la serie 20080224._x_, el primer parte indicó la versión de avim.js que se basó la extensión, mientras que el resto indicó la versión de la extensión como un número de revisión de Subversion.
+* Desde la versión 20080728.523, el segundo parte no todavía indica un número de revisión de Subversion, porque AVIM se ha traslado a un depósito Git.
+
+### Versión 20080728.523 (TBA)
+
+* Añadir un menú Entrada en Vietnamita al menú Firefox (Windows y Linux).
+* Consolidar los varios botones en la barra de herramientas a un botón único que se parece como un panel en la barra de estatus. Cuando actualiza a Firefox 29, este botón se añade automáticamente a la barra de herramientas.
+* Pudes activar o desactivar AVIM por presionar Ctrl dos veces seguidas (⌃⌃ en el Mac), exactamente como en AVIM para Chrome. AVIM produce un sonido débil para alertarte que se ha activado o desactivado. Para ajustar el volumen, ir a la entrada de AVIM en about:addons y hacer clic en el botón Opciones o Preferencias.
+* Firefox Sync ahora puede sincronizar las preferencias de AVIM sobre varios instalaciones de Firefox y Firefox Móvil.
+* Resolver una problema en los controles de texto rico que seleccionar el texto y presionar Backspace borrar demasiados caracteres.
+* Añadir una localización portugués por Mauro José da Silva.
+* Añadir una localización chinés simplificado por Wang.H.K.
+* Apoyar [iCloud](http://www.icloud.com/).
+* Apoyar Komodo Edit 8._x_.
+* Apoyar Silverlight 4 o superior.
+* Apoyar el editor [Orion](http://www.eclipse.org/orion/) de Eclipse.
+* Apoyar [Ymacs](http://www.ymacs.org/), un editor de código del estilo de emacs.
+* Borrar el apoyo de 280 Slides, que está cerrado.
+* El monitor de scripts ahora puede desactivar las funciones Teclado Virtual en Google Tiếng Việt y Google Việt Nam.
+* Resolver una problema en el editor Ace que en unas situaciones la línea actual se ejecutó como código no privilegiado de JavaScript.
+* Adoptar la versión del logotipo de AVIM para Silvermel como el icono de la extensión.
+
 ### Versión <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (sábado, el 5 de marzo de 2011)
 
 * Restorar el apoyo de Firefox 2 después más de dos años. (¡Bienvenidos, los usuarios de Windows 98!) También se apoyan las versiones antiguas de las otras aplicaciones basada en Mozilla.
