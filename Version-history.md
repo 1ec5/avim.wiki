@@ -2,7 +2,7 @@
 
 Notes about versioning:
 * Until version 20061001, the version number indicated the extension’s release date.
-* Starting with the 20080224._x_ series, the first part indicated the version of avim.js that the extension was based on, while the remaining version part indicates the version of the extension itself, expressed as a Subversion revision number.
+* Starting with the 20080224._x_ series, the first part indicated the version of avim.js that the extension was based on, while the remaining version part indicated the version of the extension itself, expressed as a Subversion revision number.
 * Starting with version 20080728.523, the second version part no longer indicates a Subversion revision number, now that AVIM has moved to a Git repository.
 
 ### Version 20080728.523 (TBA)
