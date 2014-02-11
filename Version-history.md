@@ -9,7 +9,7 @@ Notes about versioning:
 
 * Added a Vietnamese Input menu under the Firefox menu (Windows and Linux).
 * Consolidated the various toolbar buttons into a single toolbar button that resembles the status bar panel. When upgrading to Firefox 29, this button is automatically added to the toolbar.
-* You can now toggle AVIM by pressing Ctrl twice in a row (⌃⌃ on the Mac), just like in AVIM for Chrome. AVIM plays a faint sound to alert you that it has been toggled. To adjust the volume, go to AVIM’s entry in about:addons and click Preferences.
+* You can now toggle AVIM by pressing Ctrl twice in a row (⌃⌃ on the Mac), just like in AVIM for Chrome. AVIM plays a faint sound to alert you that it has been toggled. To adjust the volume, go to AVIM’s entry in about:addons and click the Options or Preferences button.
 * Firefox Sync can now keep AVIM preferences synchronized across different installations of Firefox and Firefox Mobile.
 * Fixed an issue in rich text controls where selecting text and pressing Backspace would delete one character too many.
 * Added a Brazilian Portuguese localization by Mauro José da Silva.
