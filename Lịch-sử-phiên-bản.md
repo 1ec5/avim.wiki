@@ -1,5 +1,29 @@
 [English](Version history) | [Español](Historia de las versiones) | **Tiếng Việt**
 
+Chú thích về số phiên bản:
+* Cho đến phiên bản 20061001, số phiên bản cho biết ngày phát hành của phần mở rộng.
+* Bắt đầu với loạt 20080224._x_, phần đầu cho biết phần mở rộng dựa trên phiên bản nào của avim.js, và phần còn lại cho biết số phiên bản Subversion của phần mở rộng nói riêng.
+* Bắt đầu với phiên bản 20080728.523, phần đằng sau không còn cho biết số phiên bản Subversion, vì AVIM đã được chuyển qua một kho mã nguồn Git.
+
+### Phiên bản 20080728.523 (chưa định)
+
+* Thêm một trình đơn Gõ Tiếng Việt vào trình đơn Firefox (Windows và Linux).
+* Thống nhất các nút trên thanh công cụ thành một nút tương tự với panel trên thanh trạng thái. Khi nâng cấp tới Firefox 29, nút này được tự động thêm vào thanh công cụ.
+* Hiện có thể bật/tắt AVIM bằng cách bấm Ctrl hai lần liên tục (⌃⌃ trên Mac), y chang với AVIM cho Chrome. AVIM chơi tiếng nhỏ để báo bạn về sự thay đổi. Để điều chỉnh âm lượng, hãy kiếm mục AVIM trong about:addons và bấm nút Tùy chọn hay Tùy chỉnh.
+* Firefox Sync can now keep AVIM preferences synchronized across different installations of Firefox and Firefox Mobile.
+* Fixed an issue in rich text controls where selecting text and pressing Backspace would delete one character too many.
+* Added a Brazilian Portuguese localization by Mauro José da Silva.
+* Added a Simplified Chinese localization by Wang.H.K.
+* Added support for [iCloud](http://www.icloud.com/).
+* Added support for Komodo Edit 8.x.
+* Added support for Silverlight 4 and above.
+* Added support for Eclipse’s [Orion](http://www.eclipse.org/orion/) editor.
+* Added support for [Ymacs](http://www.ymacs.org/), an emacs-style code editor.
+* Removed support for 280 Slides, which has gone offline.
+* The Script Monitor can now disable the Virtual Keyboard features at Google Tiếng Việt and Google Việt Nam.
+* Fixed an issue in the Ace editor that in some cases caused the current line to be executed as unprivileged JavaScript code.
+* Adopted the Silvermel version of the AVIM logo as the extension icon.
+
 ### Phiên bản <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (thứ bảy, ngày 5 tháng 3 năm 2011)
 
 * Phục hồi sự hỗ trợ cho Firefox 2 sau hơn hai năm. (Chào mừng những nguời vẫn còn dùng Windows 98!) Các phiên bản cũ của những chương trình hệ Mozilla khác cũng được hỗ trợ.
