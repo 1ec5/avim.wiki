@@ -9,7 +9,7 @@ Unas notas sobre los números de las versiones:
 
 * Añadir un menú Entrada en Vietnamita al menú Firefox (Windows y Linux).
 * Consolidar los varios botones en la barra de herramientas a un botón único que se parece como un panel en la barra de estatus. Cuando actualiza a Firefox 29, este botón se añade automáticamente a la barra de herramientas.
-* Pudes activar o desactivar AVIM por presionar Ctrl dos veces seguidas (⌃⌃ en el Mac), exactamente como en AVIM para Chrome. AVIM produce un sonido débil para alertarte que se ha activado o desactivado. Para ajustar el volumen, ir a la entrada de AVIM en about:addons y hacer clic en el botón Opciones o Preferencias.
+* Pudes activar o desactivar AVIM por presionar Ctrl dos veces seguidas (⌃⌃ en el Mac), exactamente como en AVIM para Chrome. AVIM produce un sonido pequeño para alertarte que se ha activado o desactivado. Para ajustar el volumen, ir a la entrada de AVIM en about:addons y hacer clic en el botón Opciones o Preferencias.
 * Firefox Sync ahora puede sincronizar las preferencias de AVIM sobre varios instalaciones de Firefox y Firefox Móvil.
 * Resolver una problema en los controles de texto rico que seleccionar el texto y presionar Backspace borrar demasiados caracteres.
 * Añadir una localización portugués por Mauro José da Silva.
