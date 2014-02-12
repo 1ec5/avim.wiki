@@ -42,3 +42,5 @@ Các tùy chọn có sẵn:
 : Nếu không được chọn, AVIM cho phép bỏ dấu vào mật khẩu, trong cả trang Web cả giao diện chương trình. Theo mặc định, tùy chọn này được chọn (mặc định không có dấu). Tùy chọn này ID là <tt>extensions.avim.passwords</tt>. Hãy cẩn thận khi sử dụng mật khẩu có dấu tại trang Web: trang đó có thể không biết xử lý các mật khẩu Unicode đúng kiểu; ngoài ra, có thể không gõ đúng mật khẩu được khi nào sử dụng máy tính khác.
 ; Hiện trong Thanh Tiện ích
 : Nếu được chọn, Thanh Tiện ích hiện nút của AVIM; nếu không, nó được ẩn. Theo mặc định, tùy chọn này được chọn (hiển thị). Tùy chọn này có ID là <tt>extensions.avim.statusBarPanel</tt>.
+; Âm lượng
+: Con trượt này điều khiển âm lượng của tiếng báo động khi bật/tắt AVIM bằng cách bấm Ctrl hai lần (⌃⌃ trên Mac). Kéo con trượt về bên trái để tắt tiếng hoặc về bên phải để mở lớn. Theo mặc định, âm lượng ở 20%. Tùy chọn này có ID là <tt>extensions.avim.volume</tt>.
