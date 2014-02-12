@@ -15,7 +15,7 @@ Notes about versioning:
 * Added a Brazilian Portuguese localization by Mauro José da Silva.
 * Added a Simplified Chinese localization by Wang.H.K.
 * Added support for [iCloud](http://www.icloud.com/).
-* Added support for Komodo Edit 8.x.
+* Added support for Komodo Edit 8._x_.
 * Added support for Silverlight 4 and above.
 * Added support for Eclipse’s [Orion](http://www.eclipse.org/orion/) editor.
 * Added support for [Ymacs](http://www.ymacs.org/), an emacs-style code editor.
