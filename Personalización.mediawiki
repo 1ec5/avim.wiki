@@ -43,3 +43,5 @@ Las opciones disponibles son:
 : Si es blanca, AVIM permite que pongas los diacríticos en las contraseñas, tanto en las páginas Web como en la interfaz de la aplicación. Por defecto, es marcada (contraseñas sin diacríticos). Esta opción es equivalente a la preferencia <tt>extensions.avim.passwords</tt>. Ten cuidado cuando uses las contraseñas con diacríticos en un sitio Web: es posible que el sitio no procese las contraseñas de Unicode correctamente; además, es posible que no puedas entrar tu contraseña correctamente cuando uses otra computadora.
 ; Mostrar en la barra de complementos
 : Si es marcada, la barra de complementos muestra el botón de AVIM; si no, lo oculta. Por defecto, es marcada (mostrado). Esta opción es equivalente a la preferencia <tt>extensions.avim.statusBarPanel</tt>.
+; Volumen
+: Este deslizante controla el volumen de la señal auditiva que se toca cuando activar o desactivar AVIM por presionar Ctrl dos veces (⌃⌃ en el Mac). Arrastrar el deslizante a la izquierda para silenciar la señal o a la derecha para tocarla más fuertemente. Por defecto, el volumen es 20%. Esta opción es equivalente a la preferencia <tt>extensions.avim.volume</tt>.
