@@ -42,3 +42,5 @@ The available options are:
 : If left unchecked, AVIM allows you to add diacritics to passwords, both on webpages and in the application’s user interface. By default, it’s checked (unaccented passwords). This option is equivalent to the <tt>extensions.avim.passwords</tt> preference. Use caution when using accented passwords on a website: the website may not handle Unicode passwords properly; additionally, you might not be able to enter your password correctly when you use a different computer.
 ; Show in Add-on Bar
 : If checked, the Add-on Bar button is displayed; otherwise, it’s hidden. By default, it’s checked (displayed). This option is equivalent to the <tt>extensions.avim.statusBarPanel</tt> preference.
+; Volume
+: This slider controls the volume of the audio cue played when toggling AVIM by pressing Ctrl twice (⌃⌃ on the Mac). Drag the slider to the left to mute the cue or to the right to make it louder. By default, it’s set to 20%. This option is equivalent to the <tt>extensions.avim.volume</tt> preference.
