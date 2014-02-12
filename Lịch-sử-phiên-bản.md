@@ -10,19 +10,19 @@ Chú thích về số phiên bản:
 * Thêm một trình đơn Gõ Tiếng Việt vào trình đơn Firefox (Windows và Linux).
 * Thống nhất các nút trên thanh công cụ thành một nút tương tự với panel trên thanh trạng thái. Khi nâng cấp tới Firefox 29, nút này được tự động thêm vào thanh công cụ.
 * Hiện có thể bật/tắt AVIM bằng cách bấm Ctrl hai lần liên tục (⌃⌃ trên Mac), y chang với AVIM cho Chrome. AVIM chơi tiếng nhỏ để báo bạn về sự thay đổi. Để điều chỉnh âm lượng, hãy kiếm mục AVIM trong about:addons và bấm nút Tùy chọn hay Tùy chỉnh.
-* Firefox Sync can now keep AVIM preferences synchronized across different installations of Firefox and Firefox Mobile.
-* Fixed an issue in rich text controls where selecting text and pressing Backspace would delete one character too many.
-* Added a Brazilian Portuguese localization by Mauro José da Silva.
-* Added a Simplified Chinese localization by Wang.H.K.
-* Added support for [iCloud](http://www.icloud.com/).
-* Added support for Komodo Edit 8.x.
-* Added support for Silverlight 4 and above.
-* Added support for Eclipse’s [Orion](http://www.eclipse.org/orion/) editor.
-* Added support for [Ymacs](http://www.ymacs.org/), an emacs-style code editor.
-* Removed support for 280 Slides, which has gone offline.
-* The Script Monitor can now disable the Virtual Keyboard features at Google Tiếng Việt and Google Việt Nam.
-* Fixed an issue in the Ace editor that in some cases caused the current line to be executed as unprivileged JavaScript code.
-* Adopted the Silvermel version of the AVIM logo as the extension icon.
+* Firefox Sync hiện có thể đồng bộ hóa các tùy chỉnh AVIM qua Firefox và Firefox Di động trên các thiết bị.
+* Sửa vấn đề chọn văn bản và bấm Backspace trong điều khiển văn bản có định dạng sẽ xóa quá nhiều chữ.
+* Thêm bản dịch tiếng Bồ Đào Nha Brasil của Mauro José da Silva.
+* Thêm bản dịch tiếng Trung Quốc giản thể của Wang.H.K.
+* Hỗ trợ [iCloud](http://www.icloud.com/).
+* Hỗ trợ Komodo Edit 8._x_.
+* Hỗ trợ Silverlight 4 trở lên.
+* Hỗ trợ trình soạn thảo [Orion](http://www.eclipse.org/orion/) của Eclipse.
+* Hỗ trợ [Ymacs](http://www.ymacs.org/), một trình soạn thảo mã nguồn kiểu emacs.
+* Không còn hỗ trợ 280 Slides vì dịch vụ đã đóng cửa.
+* Bộ giám sát kịch bản hiện có khả năng tắt chức năng Bàn phím ảo tại Google Tiếng Việt và Google Việt Nam.
+* Sửa vấn đề dòng hiện tại trong trình soạn thảo Ace được thi hành như mã nguồn JavaScript không có đặc quyền.
+* Sử dụng biểu tượng AVIM trong giao diện Silvermel làm hình tượng của phần mở rộng.
 
 ### Phiên bản <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (thứ bảy, ngày 5 tháng 3 năm 2011)
 
