@@ -18,6 +18,7 @@ Notes about versioning:
 * Added support for Komodo Edit 8._x_.
 * Added support for Silverlight 4 and above.
 * Added support for [Ymacs](http://www.ymacs.org/), an emacs-style code editor.
+* Added support for multiple selection in Ace.
 * Removed support for 280 Slides, which has gone offline.
 * The Script Monitor can now disable the Virtual Keyboard features at Google Tiếng Việt and Google Việt Nam.
 * Fixed an issue in the Ace editor that in some cases caused the current line to be executed as unprivileged JavaScript code.
