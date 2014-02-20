@@ -17,12 +17,12 @@ Chú thích về số phiên bản:
 * Hỗ trợ [iCloud](http://www.icloud.com/).
 * Hỗ trợ Komodo Edit 8._x_.
 * Hỗ trợ Silverlight 4 trở lên.
-* Hỗ trợ trình soạn thảo [Orion](http://www.eclipse.org/orion/) của Eclipse.
 * Hỗ trợ [Ymacs](http://www.ymacs.org/), một trình soạn thảo mã nguồn kiểu emacs.
 * Không còn hỗ trợ 280 Slides vì dịch vụ đã đóng cửa.
 * Bộ giám sát kịch bản hiện có khả năng tắt chức năng Bàn phím ảo tại Google Tiếng Việt và Google Việt Nam.
 * Sửa vấn đề dòng hiện tại trong trình soạn thảo Ace được thi hành như mã nguồn JavaScript không có đặc quyền.
 * Sử dụng biểu tượng AVIM trong giao diện Silvermel làm hình tượng của phần mở rộng.
+<!-- * Hỗ trợ trình soạn thảo [Orion](http://www.eclipse.org/orion/) của Eclipse. -->
 
 ### Phiên bản <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (thứ bảy, ngày 5 tháng 3 năm 2011)
 
