@@ -18,7 +18,7 @@ Unas notas sobre los números de las versiones:
 * Apoyar Komodo Edit 8._x_.
 * Apoyar Silverlight 4 o superior.
 * Apoyar [Ymacs](http://www.ymacs.org/), un editor de código del estilo de emacs.
-* Apoyar las selecciones múltiples en Ace.
+* Apoyar las selecciones múltiples simultáneas en Ace.
 * Borrar el apoyo de 280 Slides, que está cerrado.
 * El monitor de scripts ahora puede desactivar las funciones Teclado Virtual en Google Tiếng Việt y Google Việt Nam.
 * Resolver una problema en el editor Ace que en unas situaciones la línea actual se ejecutó como código no privilegiado de JavaScript.
