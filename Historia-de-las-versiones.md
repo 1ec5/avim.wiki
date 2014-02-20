@@ -17,12 +17,12 @@ Unas notas sobre los números de las versiones:
 * Apoyar [iCloud](http://www.icloud.com/).
 * Apoyar Komodo Edit 8._x_.
 * Apoyar Silverlight 4 o superior.
-* Apoyar el editor [Orion](http://www.eclipse.org/orion/) de Eclipse.
 * Apoyar [Ymacs](http://www.ymacs.org/), un editor de código del estilo de emacs.
 * Borrar el apoyo de 280 Slides, que está cerrado.
 * El monitor de scripts ahora puede desactivar las funciones Teclado Virtual en Google Tiếng Việt y Google Việt Nam.
 * Resolver una problema en el editor Ace que en unas situaciones la línea actual se ejecutó como código no privilegiado de JavaScript.
 * Adoptar la versión del logotipo de AVIM para Silvermel como el icono de la extensión.
+<!-- * Apoyar el editor [Orion](http://www.eclipse.org/orion/) de Eclipse. -->
 
 ### Versión <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (sábado, el 5 de marzo de 2011)
 
