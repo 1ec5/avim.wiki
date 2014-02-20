@@ -17,12 +17,12 @@ Notes about versioning:
 * Added support for [iCloud](http://www.icloud.com/).
 * Added support for Komodo Edit 8._x_.
 * Added support for Silverlight 4 and above.
-* Added support for Eclipse’s [Orion](http://www.eclipse.org/orion/) editor.
 * Added support for [Ymacs](http://www.ymacs.org/), an emacs-style code editor.
 * Removed support for 280 Slides, which has gone offline.
 * The Script Monitor can now disable the Virtual Keyboard features at Google Tiếng Việt and Google Việt Nam.
 * Fixed an issue in the Ace editor that in some cases caused the current line to be executed as unprivileged JavaScript code.
 * Adopted the Silvermel version of the AVIM logo as the extension icon.
+<!-- * Added support for Eclipse’s [Orion](http://www.eclipse.org/orion/) editor. -->
 
 ### Version <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (Saturday, March 5<sup>th</sup>, 2011)
 
