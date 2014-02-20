@@ -18,6 +18,7 @@ Chú thích về số phiên bản:
 * Hỗ trợ Komodo Edit 8._x_.
 * Hỗ trợ Silverlight 4 trở lên.
 * Hỗ trợ [Ymacs](http://www.ymacs.org/), một trình soạn thảo mã nguồn kiểu emacs.
+* Hỗ trợ nhiều lựa chọn cùng lúc trong Ace.
 * Không còn hỗ trợ 280 Slides vì dịch vụ đã đóng cửa.
 * Bộ giám sát kịch bản hiện có khả năng tắt chức năng Bàn phím ảo tại Google Tiếng Việt và Google Việt Nam.
 * Sửa vấn đề dòng hiện tại trong trình soạn thảo Ace được thi hành như mã nguồn JavaScript không có đặc quyền.
