@@ -22,7 +22,6 @@ Unas notas sobre los números de las versiones:
 * El monitor de scripts ahora puede desactivar las funciones Teclado Virtual en Google Tiếng Việt y Google Việt Nam.
 * Resolver una problema en el editor Ace que en unas situaciones la línea actual se ejecutó como código no privilegiado de JavaScript.
 * Adoptar la versión del logotipo de AVIM para Silvermel como el icono de la extensión.
-<!-- * Apoyar el editor [Orion](http://www.eclipse.org/orion/) de Eclipse. -->
 
 ### Versión <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (sábado, el 5 de marzo de 2011)
 
