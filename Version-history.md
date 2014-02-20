@@ -22,7 +22,6 @@ Notes about versioning:
 * The Script Monitor can now disable the Virtual Keyboard features at Google Tiếng Việt and Google Việt Nam.
 * Fixed an issue in the Ace editor that in some cases caused the current line to be executed as unprivileged JavaScript code.
 * Adopted the Silvermel version of the AVIM logo as the extension icon.
-<!-- * Added support for Eclipse’s [Orion](http://www.eclipse.org/orion/) editor. -->
 
 ### Version <a href="http://avim.1ec5.org/downloads/avim-20080728.450.xpi" type="application/x-xpinstall" rel="bookmark">20080728.450</a> (Saturday, March 5<sup>th</sup>, 2011)
 
