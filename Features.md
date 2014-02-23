@@ -10,7 +10,7 @@ The AVIM extension brings you **modern Vietnamese typing** with one of the faste
 
 The extension comes with a complete user interface, giving you much more control over your typing than webpage-based IMEs:
 
-* A compact **toolbar button** displays the current input method. Clicking on the button toggles AVIM on and off; an attached menu lets you choose an input method. On older versions of Firefox, these same options are also available in an **Add-on bar panel**.
+* A compact **toolbar button** displays the current input method. Clicking on the button toggles AVIM on and off; an attached menu lets you choose an input method. On older versions of Firefox, these same options are also available in an **Add-on Bar panel**.
 * A **preferences dialog box**, accessible through the Add-ons window (Tools ▸ Add-ons), allows you to configure AVIM’s behavior in detail.
 * Several **keyboard shortcuts** keep you from having to reach for the mouse. AVIM can be quickly enabled or disabled by toggling the Enabled option of either menu, or by pressing Ctrl twice in a row (⌃⌃ on the Mac), or by pressing Ctrl+Alt+V (⌥⌘V on the Mac). These shortcuts are useful when entering foreign words or source code into a webpage.
 * AVIM is available in **seven languages** – Dutch, English, German, Portuguese, Simplified Chinese, Spanish, and Vietnamese – all in one small download. The extension automatically selects its interface language based on the Firefox localization that you’re using; if AVIM isn’t available in that language, it defaults to English.
