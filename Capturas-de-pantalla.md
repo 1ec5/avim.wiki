@@ -1,12 +1,17 @@
 [English](Screenshots) | **Español** | [Tiếng Việt](Hình chụp màn hình)
 
 ![Barra de Complementos](mac109 ff28 vi status.png)
-Un botón en la Barra de Complementos te permite configurar las opciones básicas de AVIM. El botón indica el método de entrada actual; cuando AVIM está apagado, el nombre del método de entrada actual es tachado.
+En Firefox 28 y anterior, un botón en la Barra de Complementos te permite configurar las opciones básicas de AVIM. El botón indica el método de entrada actual; cuando AVIM está apagado, el nombre del método de entrada actual es tachado.
 
 * * * *
 
-![Barra de Herramientas](mac109 ff29 en tb.png)
-Firefox 29 y superior todavía no tienen una Barra de Complementos, entonces AVIM automáticamente añade un botón a la barra de herramientas.
+![Barra de herramientas](mac109 ff29 en tb.png)
+En Firefox 29 y siguiente, las mismas opciones están disponibles por un botón en la barra de herramientas.
+
+* * * *
+
+![Menú](win8 ff29 vi menu.png)
+AVIM es completamente compatible con la interfaz “Australis” de Firefox.
 
 * * * *
 

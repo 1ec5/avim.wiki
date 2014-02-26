@@ -1,12 +1,17 @@
 [English](Screenshots) | [Español](Capturas de pantalla) | **Tiếng Việt**
 
 ![Thanh Tiện ích](mac109 ff28 vi status.png)
-Nút nhỏ trên thanh Tiện ích cho phép thay đổi các tùy chọn cơ bản của AVIM. Nút cho biết kiểu gõ hiện tại; khi AVIM được tắt, tên kiểu gõ này được gạch ngang.
+Trong Firefox 28 trở xuống, một nút nhỏ trên thanh Tiện ích cho phép thay đổi các tùy chọn cơ bản của AVIM. Nút cho biết kiểu gõ hiện tại; khi AVIM được tắt, tên kiểu gõ này được gạch ngang.
 
 * * * *
 
 ![Thanh công cụ](mac109 ff29 en tb.png)
-Firefox 29 trở lên không có thanh Tiện ích, nên AVIM tự động thêm nút vào thanh công cụ.
+Trong Firefox 29 trở lên, các tùy chọn được truy cập từ một nút trên thanh công cụ.
+
+* * * *
+
+![Trình đơn](win8 ff29 vi menu.png)
+AVIM hoàn toàn tương thích với giao diện “Australis” của Firefox.
 
 * * * *
 
@@ -21,4 +26,4 @@ AVIM hoạt động ở tất cả mọi hộp văn bản trong ứng dụng, ch
 * * * *
 
 ![Ứng dụng Web của Office](mac109 ff29 en owa.png)
-AVIM cũng tương thích với nhiều ứng dụng Web, chẳng hạn các Ứng dụng Web của Office.
+AVIM cũng tương thích với nhiều ứng dụng Web, chẳng hạn như các Ứng dụng Web của Office.
