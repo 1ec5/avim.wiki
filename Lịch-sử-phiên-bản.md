@@ -3,9 +3,9 @@
 Chú thích về số phiên bản:
 * Cho đến phiên bản 20061001, số phiên bản cho biết ngày phát hành của phần mở rộng.
 * Bắt đầu với loạt 20080224._x_, phần đầu cho biết phần mở rộng dựa trên phiên bản nào của avim.js, và phần còn lại cho biết số phiên bản Subversion của phần mở rộng nói riêng.
-* Bắt đầu với phiên bản 20080728.523, phần đằng sau không còn cho biết số phiên bản Subversion, vì AVIM đã được chuyển qua một kho mã nguồn Git.
+* Bắt đầu với phiên bản 20080728.524, phần đằng sau không còn cho biết số phiên bản Subversion, vì AVIM đã được chuyển qua một kho mã nguồn Git.
 
-### Phiên bản 20080728.523 (chưa định)
+### Phiên bản <a href="http://avim.1ec5.org/downloads/avim-20080728.524.xpi" type="application/x-xpinstall" rel="bookmark">20080728.524</a> (thứ tư, ngày 26 tháng 2 năm 2014)
 
 * Thêm một trình đơn Gõ Tiếng Việt vào trình đơn Firefox (Windows và Linux).
 * Thống nhất các nút trên thanh công cụ thành một nút tương tự với panel trên thanh trạng thái. Khi nâng cấp tới Firefox 29, nút này được tự động thêm vào thanh công cụ.
