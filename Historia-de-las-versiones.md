@@ -5,7 +5,7 @@ Unas notas sobre los números de las versiones:
 * De la serie 20080224._x_, el primer parte indicó la versión de avim.js que se basó la extensión, mientras que el resto indicó la versión de la extensión como un número de revisión de Subversion.
 * Desde la versión 20080728.523, el segundo parte no todavía indica un número de revisión de Subversion, porque AVIM se ha traslado a un depósito Git.
 
-### Versión 20080728.523 (TBA)
+### Versión <a href="http://avim.1ec5.org/downloads/avim-20080728.524.xpi" type="application/x-xpinstall" rel="bookmark">20080728.524</a> (miércoles, el 26 de febrero de 2014)
 
 * Añadir un menú Entrada en Vietnamita al menú Firefox (Windows y Linux).
 * Consolidar los varios botones en la barra de herramientas a un botón único que se parece como un panel en la barra de estatus. Cuando actualiza a Firefox 29, este botón se añade automáticamente a la barra de herramientas.
