@@ -8,7 +8,7 @@ Notes about versioning:
 ### Version 20080728.525 (in development)
 
 * Improved compatibility with Firefox 34.
-* Restored rudimentary support for Google Docs and Google Sheets. Google’s built-in input tools feature is automatically disabled when AVIM is enabled, to avoid conflicts between the two IMEs.
+* Restored rudimentary support for Google Docs and Google Slides. Google’s built-in input tools feature is automatically disabled when AVIM is enabled, to avoid conflicts between the two IMEs.
 * Restored support for iCloud.
 
 ### Version <a href="http://avim.1ec5.org/downloads/avim-20080728.524.xpi" type="application/x-xpinstall" rel="bookmark">20080728.524</a> (Wednesday, February 26<sup>th</sup>, 2014)
