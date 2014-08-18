@@ -5,7 +5,7 @@ Chú thích về số phiên bản:
 * Bắt đầu với loạt 20080224._x_, phần đầu cho biết phần mở rộng dựa trên phiên bản nào của avim.js, và phần còn lại cho biết số phiên bản Subversion của phần mở rộng nói riêng.
 * Bắt đầu với phiên bản 20080728.524, phần đằng sau không còn cho biết số phiên bản Subversion, vì AVIM đã được chuyển qua một kho mã nguồn Git.
 
-### Phiên bản 20080728.525 (đang phát triển)
+### Phiên bản beta <a href="http://avim.1ec5.org/downloads/avim-20080728.525b.xpi" type="application/x-xpinstall" rel="bookmark">20080728.525b</a> (thứ hai, ngày 18 tháng 8 năm 2014)
 
 * Tương thích hơn với Firefox 34.
 * Phục hồi sự hỗ trợ cho Google Docs và Google Slides. Khi nào AVIM được bật lên, nó tự động tắt các công cụ nhập liệu của Google để tránh xung đột giữa hai bộ gõ.
