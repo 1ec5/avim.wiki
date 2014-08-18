@@ -5,6 +5,12 @@ Notes about versioning:
 * Starting with the 20080224._x_ series, the first part indicated the version of avim.js that the extension was based on, while the remaining version part indicated the version of the extension itself, expressed as a Subversion revision number.
 * Starting with version 20080728.524, the second version part no longer indicates a Subversion revision number, now that AVIM has moved to a Git repository.
 
+### Version 20080728.525 (in development)
+
+* Improved compatibility with Firefox 34.
+* Restored rudimentary support for Google Docs and Google Sheets. Google’s built-in input tools feature is automatically disabled when AVIM is enabled, to avoid conflicts between the two IMEs.
+* Restored support for iCloud.
+
 ### Version <a href="http://avim.1ec5.org/downloads/avim-20080728.524.xpi" type="application/x-xpinstall" rel="bookmark">20080728.524</a> (Wednesday, February 26<sup>th</sup>, 2014)
 
 * Added a Vietnamese Input menu under the Firefox menu (Windows and Linux).
