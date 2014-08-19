@@ -5,6 +5,10 @@ Unas notas sobre los números de las versiones:
 * De la serie 20080224._x_, el primer parte indicó la versión de avim.js que se basó la extensión, mientras que el resto indicó la versión de la extensión como un número de revisión de Subversion.
 * Desde la versión 20080728.524, el segundo parte no todavía indica un número de revisión de Subversion, porque AVIM se ha traslado a un depósito Git.
 
+### Versión 20080728.525 (en desarrollo)
+
+* Una vez más, AVIM detectar que Mudim está activada cuando about:addons está abierto.
+
 ### Versión beta <a href="http://avim.1ec5.org/downloads/avim-20080728.525b.xpi" type="application/x-xpinstall" rel="bookmark">20080728.525b</a> (lunes, el 18 de agosto de 2014)
 
 * Mejorar la compatibilidad con Firefox 34.
