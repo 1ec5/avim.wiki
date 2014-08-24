@@ -7,6 +7,8 @@ Notes about versioning:
 
 ### Version 20080728.525 (in development)
 
+* Reduced memory usage when multiple windows are open.
+* In rich text editors, as well as in Komodo IDE and Komodo Edit, the caret now stays in the right place after undoing and redoing.
 * AVIM once again detects when Mudim is on while about:addons is open.
 
 ### Beta version <a href="http://avim.1ec5.org/downloads/avim-20080728.525b.xpi" type="application/x-xpinstall" rel="bookmark">20080728.525b</a> (Monday, August 18<sup>th</sup>, 2014)
