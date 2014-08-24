@@ -7,6 +7,8 @@ Unas notas sobre los números de las versiones:
 
 ### Versión 20080728.525 (en desarrollo)
 
+* Reducir el uso de memoria mientras que varias ventanas están abiertas.
+* En los editores de texto rico, así como en Komodo IDE y Komodo Edit, el cursor ahora se queda en el lugar correcto después de deshacer y rehacer.
 * Una vez más, AVIM detectar que Mudim está activada cuando about:addons está abierto.
 
 ### Versión beta <a href="http://avim.1ec5.org/downloads/avim-20080728.525b.xpi" type="application/x-xpinstall" rel="bookmark">20080728.525b</a> (lunes, el 18 de agosto de 2014)
