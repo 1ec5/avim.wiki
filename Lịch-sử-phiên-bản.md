@@ -7,6 +7,8 @@ Chú thích về số phiên bản:
 
 ### Phiên bản 20080728.525 (đang phát triển)
 
+* Giảm nhẹ bộ nhớ khi mở nhiều cửa sổ.
+* Trong các hộp văn bản có định dạng, cũng như trong Komodo IDE và Komodo Edit, con nháy được giữ ở vị trí đúng sau khi hoàn tác và làm lại.
 * AVIM lại nhận thấy rằng Mudim đang được bật lên trong lúc about:addons đang mở.
 
 ### Phiên bản beta <a href="http://avim.1ec5.org/downloads/avim-20080728.525b.xpi" type="application/x-xpinstall" rel="bookmark">20080728.525b</a> (thứ hai, ngày 18 tháng 8 năm 2014)
