@@ -8,6 +8,7 @@ Notes about versioning:
 ### Version 20080728.525 (in development)
 
 * Reduced memory usage when multiple windows are open.
+* Added support for Silverlight in Firefox 32 and above.
 * In rich text editors, as well as in Komodo IDE and Komodo Edit, the caret now stays in the right place after undoing and redoing.
 * AVIM once again detects when Mudim is on while about:addons is open.
 
