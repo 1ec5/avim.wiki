@@ -9,6 +9,7 @@ Notes about versioning:
 
 * Reduced memory usage when multiple windows are open.
 * Added support for Silverlight in Firefox 32 and above.
+* AVIM now recognizes Silverlight applets after dismissing [click-to-play](https://blog.mozilla.org/futurereleases/2013/09/24/plugin-activation-in-firefox/).
 * In rich text editors, as well as in Komodo IDE and Komodo Edit, the caret now stays in the right place after undoing and redoing.
 * AVIM once again detects when Mudim is on while about:addons is open.
 
