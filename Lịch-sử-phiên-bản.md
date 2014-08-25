@@ -7,8 +7,8 @@ Chú thích về số phiên bản:
 
 ### Phiên bản 20080728.525 (đang phát triển)
 
-* Hỗ trợ Silverlight trong Firefox 32 trở lên.
 * Giảm nhẹ bộ nhớ khi mở nhiều cửa sổ.
+* Hỗ trợ Silverlight trong Firefox 32 trở lên.
 * Trong các hộp văn bản có định dạng, cũng như trong Komodo IDE và Komodo Edit, con nháy được giữ ở vị trí đúng sau khi hoàn tác và làm lại.
 * AVIM lại nhận thấy rằng Mudim đang được bật lên trong lúc about:addons đang mở.
 
