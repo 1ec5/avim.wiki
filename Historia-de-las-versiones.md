@@ -8,6 +8,7 @@ Unas notas sobre los números de las versiones:
 ### Versión 20080728.525 (en desarrollo)
 
 * Reducir el uso de memoria mientras que varias ventanas están abiertas.
+* Resolver las regresiones de teclear.
 * Apoyar Silverlight en Firefox 32 y superior.
 * AVIM ahora now reconoce los applets de Silverlight después de ocultar el [click-to-play](https://blog.mozilla.org/futurereleases/2013/09/24/plugin-activation-in-firefox/).
 * En los editores de texto rico, así como en Komodo IDE y Komodo Edit, el cursor ahora se queda en el lugar correcto después de deshacer y rehacer.
