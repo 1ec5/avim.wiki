@@ -8,6 +8,7 @@ Chú thích về số phiên bản:
 ### Phiên bản 20080728.525 (đang phát triển)
 
 * Giảm nhẹ bộ nhớ khi mở nhiều cửa sổ.
+* Sửa những lỗi hồi quy trong việc bỏ dấu.
 * Hỗ trợ Silverlight trong Firefox 32 trở lên.
 * AVIM hiện nhận ra các applet Silverlight sau khi bỏ màn [click-to-play](https://blog.mozilla.org/futurereleases/2013/09/24/plugin-activation-in-firefox/).
 * Trong các hộp văn bản có định dạng, cũng như trong Komodo IDE và Komodo Edit, con nháy được giữ ở vị trí đúng sau khi hoàn tác và làm lại.
