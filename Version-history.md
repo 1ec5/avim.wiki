@@ -8,6 +8,7 @@ Notes about versioning:
 ### Version 20080728.525 (in development)
 
 * Reduced memory usage when multiple windows are open.
+* Fixed typing regressions.
 * Added support for Silverlight in Firefox 32 and above.
 * AVIM now recognizes Silverlight applets after dismissing [click-to-play](https://blog.mozilla.org/futurereleases/2013/09/24/plugin-activation-in-firefox/).
 * In rich text editors, as well as in Komodo IDE and Komodo Edit, the caret now stays in the right place after undoing and redoing.
