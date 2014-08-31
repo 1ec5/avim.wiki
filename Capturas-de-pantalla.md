@@ -25,5 +25,5 @@ AVIM funciona en cada caja de texto en la aplicación, por ejemplo la barra de b
 
 * * * *
 
-![Office Web Apps](mac109 ff29 en owa.png)
-AVIM también es compatible con muchas aplicaciones de Web, como Office Web Apps.
+![Office Online](mac109 ff29 en owa.png)
+AVIM también es compatible con muchas aplicaciones de Web, como Office Online.
