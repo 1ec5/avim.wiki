@@ -19,7 +19,7 @@ No como los otros IMEs en forma extensión, AVIM **funciona en todas partes** de
 
 * AVIM reconoce **cada caja de texto en cada página Web** que visites. (Sin embargo, AVIM ignora las cajas de contraseña por defecto.)
 * Esta extensión también reconoce **cada caja de texto en Firefox en sí**, incluyendo las en las ventanas estándares como el Catálogo (previamente se llama Organizador de Marcadores), cualquiera ventana que una extensión abra, y cualquiera caja de diálogo que una página Web mostre usando JavaScript.
-* AVIM apoya completamente cualquiera página Web escrito en HTML, aún las aplicaciónes Web completas como **[Office Online](https://office.com/?omkt=es-ES)** y **[iCloud](http://www.icloud.com/)**.
+* AVIM apoya completamente cualquiera página Web escrito en HTML, aún las aplicaciónes Web completas como **[Google Drive](http://drive.google.com/)**, **[Office Online](https://office.com/?omkt=es-ES)**, **[iCloud](http://www.icloud.com/)**, y **[Zoho Docs](https://docs.zoho.com/)**.
 * AVIM es el único extensión de método de entrada que apoya el plugin **[Microsoft Silverlight](http://www.microsoft.com/silverlight/)**.
 * Esta extensión apoya más aplicaciones como el reproductor multimedia **[Nightingale](http://getnightingale.com/)**, el cliente de correo electrónico **[Thunderbird](http://www.mozilla.org/es-ES/thunderbird/)**, y el programa informático **[Komodo IDE](http://www.activestate.com/komodo-ide)**.
 
