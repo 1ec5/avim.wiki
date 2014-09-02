@@ -19,7 +19,7 @@ Unlike other IME extensions for Firefox, AVIM **works everywhere**:
 
 * AVIM recognizes **every textbox in every webpage** you visit. (Although AVIM ignores password boxes by default.)
 * The extension also recognizes **every textbox in Firefox itself**, including those in built-in windows such as the Library, any window opened by an extension, and any dialog box that a webpage displays using JavaScript.
-* AVIM fully supports any webpage written in HTML, even full-fledged Web apps like **[Office Online](https://office.com/)** and **[iCloud](http://www.icloud.com/)**.
+* AVIM fully supports any webpage written in HTML, even full-fledged Web apps like **[Google Drive](http://drive.google.com/)**, **[Office Online](https://office.com/)**, **[iCloud](http://www.icloud.com/)**, and **[Zoho Docs](https://docs.zoho.com/)**.
 * AVIM is the only IME extension that supports the **[Microsoft Silverlight](http://www.microsoft.com/silverlight/)** plugin.
 * The extension supports a variety of applications besides Firefox, like the **[Nightingale](http://getnightingale.com/)** media player, **[Thunderbird](http://www.mozilla.org/en-US/thunderbird/)** e-mail client, and **[Komodo IDE](http://www.activestate.com/komodo-ide)** programming environment.
 
