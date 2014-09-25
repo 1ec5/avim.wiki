@@ -12,6 +12,10 @@ With AVIM for Firefox, you can type Vietnamese into _every_ website and _every_ 
 
 ### I use Chrome and I like Google Input Tools. Why should I switch to AVIM for Firefox?
 
+### But I really like Chrome. Can you make a version of AVIM for Chrome?
+
+Good news and bad news. The good news is that Nguyễn Kim Kha has already created [AVIM for Chrome](https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh). The bad news is that Chrome places a lot of restrictions on extensions, so AVIM for Chrome doesn’t work in the search bar or in Google Docs, and undo and redo don’t work very well.
+
 ### My operating system already includes an IME. Why should I use AVIM for Firefox?
 
 ### Is AVIM secure? Does it protect my privacy?
