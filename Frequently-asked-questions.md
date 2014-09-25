@@ -1,3 +1,5 @@
+_This document is under construction._
+
 ### What is an IME? Why is it needed for typing Vietnamese?
 
 ### My favorite website already includes an IME. Why should I use AVIM for Firefox?
