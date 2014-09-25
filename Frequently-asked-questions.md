@@ -12,7 +12,7 @@ With AVIM for Firefox, you can type Vietnamese into _every_ website and _every_ 
 
 Google Input Tools automatically puts accent marks on the words you type. But to do that, it has to send Google’s servers everything you type, while you type. Unlike Google Input Tools, AVIM never sends your keystrokes to anyone.
 
-Google Input Tools also has a less risky mode that doesn’t automatically insert accent marks. But that isn’t really an input method. If you type the accent marks after you type all the letters of the word, the accent marks all go on the last letter of the word, like this: “Vieṭ̂”. In AVIM, you can even go back to a word and replace the accent marks without having to retype the word.
+Google Input Tools also has a less risky mode that doesn’t automatically insert accent marks. But that isn’t really an input method. If you type the accent marks after you type all the letters of the word, the accent marks all go on the last letter of the word, like this: “Vieṭ̂”. In AVIM, the accent marks go in the right place, and you can even go back to a word and replace the accent marks without having to retype the word.
 
 AVIM also works with all the popular Web applications, not just Google’s.
 
