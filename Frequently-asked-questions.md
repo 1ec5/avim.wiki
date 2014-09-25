@@ -2,6 +2,8 @@ _This document is under construction._
 
 ### What is an IME? Why is it needed for typing Vietnamese?
 
+An [input method editor](https://en.wikipedia.org/wiki/Input_method) (IME) is a tool that works with your ordinary keyboard so you can type in certain languages. In the old days, to type Vietnamese, you’d use a keyboard layout like TCVN 6064:1995 or "Microsoft Windows". But keyboard layouts are inconvenient: to type "viết" in TCVN, you have to type <kbd>v</kbd><kbd>i</kbd><kbd>3</kbd><kbd>8</kbd><kbd>t</kbd>. On the other hand, with an input method, you can type the accent marks in later: <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>e</kbd><kbd>t</kbd><kbd>j</kbd> in Telex, <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>t</kbd><kbd>^</kbd><kbd>.</kbd> in VIQR, etc.
+
 ### My favorite website already includes an IME. Why should I use AVIM for Firefox?
 
 ### I use Chrome and I like Google Input Tools. Why should I switch to AVIM for Firefox?
@@ -10,7 +12,7 @@ _This document is under construction._
 
 ### Is AVIM secure? Does it protect my privacy?
 
-Yes and yes. Unlike other popular IMEs, AVIM never sends your keystrokes anywhere while you type. It’s totally local to your computer.
+Yes and yes. Unlike [other popular Vietnamese IMEs](https://chrome.google.com/webstore/detail/google-input-tools/mclkkofklkfljcocdinagocijmpgbhab), AVIM never sends your keystrokes to anyone while you type. It’s totally local to your computer.
 
 Nonetheless, Firefox does occasionally check addons.mozilla.org to see whether your copy of AVIM is up-to-date. When that happens, the versions of Firefox and AVIM you’re using are sent to Mozilla’s servers, but no personally identifiable information is sent. Also, if you use [Firefox Sync](https://account.services.mozilla.com/), [your AVIM preferences](Customization) – your preferred input method etc. – are stored in your Sync account for backup. You can disable all these services at any time using Firefox’s Options or Preferences dialog.
 
