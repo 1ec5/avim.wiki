@@ -22,7 +22,11 @@ Good news and bad news. The good news is that Nguyễn Kim Kha has already creat
 
 Yes and yes. Unlike [other popular Vietnamese IMEs](https://chrome.google.com/webstore/detail/google-input-tools/mclkkofklkfljcocdinagocijmpgbhab), AVIM never sends your keystrokes to anyone while you type. It’s totally local to your computer.
 
-Nonetheless, Firefox does occasionally check addons.mozilla.org to see whether your copy of AVIM is up-to-date. When that happens, the versions of Firefox and AVIM you’re using are sent to Mozilla’s servers, but no personally identifiable information is sent. Also, if you use [Firefox Sync](https://account.services.mozilla.com/), [your AVIM preferences](Customization) – your preferred input method etc. – are stored in your Sync account for backup. You can disable all these services at any time using Firefox’s Options or Preferences dialog.
+Nonetheless, Firefox does occasionally check addons.mozilla.org to see whether your copy of AVIM is up-to-date. When that happens, the versions of Firefox and AVIM you’re using are sent to Mozilla’s servers, but no personally identifiable information is sent. Also, if you use [Firefox Sync](https://account.services.mozilla.com/), [your AVIM preferences](#Customization) – your preferred input method etc. – are stored in your Sync account for backup. You can disable all these services at any time using Firefox’s Options or Preferences dialog.
+
+### How do I use this thing?
+
+See [Typing in Vietnamese](Typing in Vietnamese).
 
 ### Why can’t I type Vietnamese into Flash or Java?
 
