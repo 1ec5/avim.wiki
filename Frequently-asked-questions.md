@@ -44,4 +44,4 @@ The short answer is that plugins like Flash and Java run like separate programs,
 
 ### Can you fix AVIM? It doesn’t work on my favorite website.
 
-Please [report the issue](https://github.com/1ec5/avim/issues/new) and we’ll do our best to support the website. Indicate the version of AVIM, the version of Firefox, and the input method you’re using.
+Please [report the issue](https://github.com/1ec5/avim/issues/new) and we’ll do our best to figure out what’s wrong. Indicate the version of AVIM, the version of Firefox, and the input method you’re using.
