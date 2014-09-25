@@ -8,9 +8,13 @@ In the old days, to type Vietnamese, you’d use a keyboard layout like TCVN 606
 
 ### My favorite website already includes an IME. Why should I use AVIM for Firefox?
 
-With AVIM for Firefox, you can type Vietnamese into _every_ website and _every_ part of Firefox, including the search bar and find bar. And you don’t have to turn off the IME in your favorite website; AVIM will disable it for you automatically.
+With AVIM for Firefox, you can type Vietnamese into _every_ website and _every_ part of Firefox, including the search bar and find bar. And the caret stays in the same place after you undo and redo, so you don’t lose your place. You don’t have to turn off the IME in your favorite website; AVIM will disable it for you automatically.
 
 ### I use Chrome and I like Google Input Tools. Why should I switch to AVIM for Firefox?
+
+Google Input Tools automatically puts accent marks on the words you type. But to do that, it has to send Google’s servers everything you type, while you type. Unlike Google Input Tools, AVIM never sends your keystrokes to anyone.
+
+Google Input Tools also has a less risky mode that doesn’t automatically insert accent marks. But that isn’t really an input method. If you type the accent marks after you type all the letters of the word, the accent marks all go on the last letter of the word, like this: “Vieṭ̂”.
 
 ### But I really like Chrome. Can you make a version of AVIM for Chrome?
 
