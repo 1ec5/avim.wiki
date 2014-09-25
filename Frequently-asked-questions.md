@@ -14,13 +14,17 @@ With AVIM for Firefox, you can type Vietnamese into _every_ website and _every_ 
 
 Google Input Tools automatically puts accent marks on the words you type. But to do that, it has to send Google’s servers everything you type, while you type. Unlike Google Input Tools, AVIM never sends your keystrokes to anyone.
 
-Google Input Tools also has a less risky mode that doesn’t automatically insert accent marks. But that isn’t really an input method. If you type the accent marks after you type all the letters of the word, the accent marks all go on the last letter of the word, like this: “Vieṭ̂”.
+Google Input Tools also has a less risky mode that doesn’t automatically insert accent marks. But that isn’t really an input method. If you type the accent marks after you type all the letters of the word, the accent marks all go on the last letter of the word, like this: “Vieṭ̂”. In AVIM, you can even go back to a word and replace the accent marks without having to retype the word.
+
+AVIM also works with all the popular Web applications, not just Google’s.
 
 ### But I really like Chrome. Can you make a version of AVIM for Chrome?
 
-Good news and bad news. The good news is that Nguyễn Kim Kha has already created [AVIM for Chrome](https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh). The bad news is that Chrome places a lot of restrictions on extensions, so AVIM for Chrome doesn’t work in the search bar or in Google Docs, and undo and redo don’t work very well.
+There’s good news and bad news. The good news is that Nguyễn Kim Kha has already created [AVIM for Chrome](https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh). The bad news is that Chrome places a lot of restrictions on extensions, so AVIM for Chrome doesn’t work in the search bar or in Google Docs, and undo and redo don’t work very well.
 
 ### My operating system already includes an IME. Why should I use AVIM for Firefox?
+
+If you notice a spelling mistake – if you chose the wrong accent mark – AVIM lets you go back and correct the accent mark without having to retype the whole word.
 
 ### Is AVIM secure?
 
@@ -30,7 +34,7 @@ Yes! AVIM interacts with webpages through “sandboxes”, a Firefox feature tha
 
 Yes! Unlike [other popular Vietnamese IMEs](https://chrome.google.com/webstore/detail/google-input-tools/mclkkofklkfljcocdinagocijmpgbhab), AVIM never sends your keystrokes to anyone while you type. It’s totally local to your computer.
 
-Nonetheless, Firefox does occasionally check addons.mozilla.org to see whether your copy of AVIM is up-to-date. When that happens, the versions of Firefox and AVIM you’re using are sent to Mozilla’s servers, but no personally identifiable information is sent. Also, if you use [Firefox Sync](https://account.services.mozilla.com/), [your AVIM preferences](Customization) – your preferred input method etc. – are stored in your Sync account for backup. You can disable all these services at any time using Firefox’s Options or Preferences dialog.
+Firefox does occasionally check addons.mozilla.org to see whether your copy of AVIM is up-to-date. When that happens, the versions of Firefox and AVIM you’re using are sent to Mozilla’s servers, but no personally identifiable information is sent. Also, if you use [Firefox Sync](https://account.services.mozilla.com/), [your AVIM preferences](Customization) – your preferred input method etc. – are stored in your Sync account for backup. You can disable all these services at any time using Firefox’s Options or Preferences dialog.
 
 ### How do I use this thing?
 
