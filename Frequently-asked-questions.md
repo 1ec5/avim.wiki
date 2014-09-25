@@ -2,9 +2,11 @@ _This document is under construction._
 
 ### What is an IME? Why is it needed for typing Vietnamese?
 
-An [input method editor](https://en.wikipedia.org/wiki/Input_method) (IME) is a tool that works with your ordinary keyboard so you can type in certain languages. In the old days, to type Vietnamese, you’d use a keyboard layout like TCVN 6064:1995 or "Microsoft Windows". But keyboard layouts are inconvenient: to type "viết" in TCVN, you have to type <kbd>v</kbd><kbd>i</kbd><kbd>3</kbd><kbd>8</kbd><kbd>t</kbd>. On the other hand, with an input method, you can type the accent marks in later: <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>e</kbd><kbd>t</kbd><kbd>j</kbd> in Telex, <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>t</kbd><kbd>^</kbd><kbd>.</kbd> in VIQR, etc.
+An [input method editor](https://en.wikipedia.org/wiki/Input_method) (IME) is a tool that works with your ordinary keyboard so you can type in certain languages. In the old days, to type Vietnamese, you’d use a keyboard layout like TCVN 6064:1995 or "Microsoft Windows". But keyboard layouts are inconvenient: to type "viết" in TCVN, you have to type <kbd>v</kbd><kbd>i</kbd><kbd>3</kbd><kbd>8</kbd><kbd>t</kbd> – in that order. On the other hand, with an input method, you can type the accent marks in later: <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>e</kbd><kbd>t</kbd><kbd>j</kbd> in Telex, <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>t</kbd><kbd>^</kbd><kbd>.</kbd> in VIQR, etc.
 
 ### My favorite website already includes an IME. Why should I use AVIM for Firefox?
+
+With AVIM for Firefox, you can type Vietnamese into _every_ website and _every_ part of Firefox, including the search bar and find bar. And you don’t have to turn off the IME in your favorite website; AVIM will disable it for you automatically.
 
 ### I use Chrome and I like Google Input Tools. Why should I switch to AVIM for Firefox?
 
