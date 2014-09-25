@@ -1,5 +1,3 @@
-_This document is under construction._
-
 ### What is an IME? Why do I need an IME to type in Vietnamese?
 
 An [input method editor](https://en.wikipedia.org/wiki/Input_method) (IME) is a tool that works with your ordinary keyboard so you can type in certain languages. The Vietnamese alphabet is so complicated with accent marks and tone marks that you’d need about 100 keys on a keyboard to type all the possible letters. (To put it in perspective, Chinese typewriters have [thousands of keys](https://commons.wikimedia.org/wiki/File:Chinese_typewriter.jpg)!)
@@ -45,3 +43,5 @@ See [Typing in Vietnamese](Typing in Vietnamese).
 The short answer is that plugins like Flash and Java run like separate programs, even if they look like they’re part of Firefox. It [isn’t possible](https://github.com/1ec5/avim/issues/87) for AVIM or any other extension to communicate with these plugins. However, AVIM does feature support for the [Silverlight](http://www.microsoft.com/silverlight/) plugin. Consider contacting the developer of your favorite Flash applications about either [Viettyping for Flash](http://vietdev.sourceforge.net/jscript/flashviettyping/) or Silverlight.
 
 ### Can you fix AVIM? It doesn’t work on my favorite website.
+
+Please [report the issue](https://github.com/1ec5/avim/issues/new) and we’ll do our best to support the website. Indicate the version of AVIM, the version of Firefox, and the input method you’re using.
