@@ -1,3 +1,5 @@
+**English** | [Tiếng Việt](Câu hỏi thường gặp)
+
 ### What is an IME? Why do I need an IME to type in Vietnamese?
 
 An [input method editor](https://en.wikipedia.org/wiki/Input_method) (IME) is a tool that works with your ordinary keyboard so you can type in certain languages. The Vietnamese alphabet is so complicated with accent marks and tone marks that you’d need about 100 keys on a keyboard to type all the possible letters. (To put it in perspective, Chinese typewriters have [thousands of keys](https://commons.wikimedia.org/wiki/File:Chinese_typewriter.jpg)!)
