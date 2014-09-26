@@ -3,6 +3,7 @@
 
 ##### Tiếng Việt
 [Trang chủ](http://avim.1ec5.org/)<br />
+[Câu hỏi thường gặp](Câu hỏi thường gặp)<br />
 [Tính năng](Tính năng)<br />
 [So sánh tính năng](http://avim.1ec5.org/compare.html)<br />
 [Hình chụp màn hình](Hình chụp màn hình)<br />
