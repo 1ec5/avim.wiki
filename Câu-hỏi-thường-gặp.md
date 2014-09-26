@@ -1,4 +1,4 @@
-[English](Frequently asked questions) | [Español](Características) | **Tiếng Việt**
+[English](Frequently asked questions) | **Tiếng Việt**
 
 ### Bộ gõ là gì? Tại sao cần bộ gõ để nhập tiếng Việt?
 
@@ -15,6 +15,8 @@
 ### AVIM có bảo vệ tính riêng tư của tôi không?
 
 ### Làm sao dùng công cụ này?
+
+Xem [Cách gõ tiếng Việt](Cách gõ tiếng Việt).
 
 ### Tại sao tôi không nhập được tiếng Việt trong các hộp Flash hay Java?
 
