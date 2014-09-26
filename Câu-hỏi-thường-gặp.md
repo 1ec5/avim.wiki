@@ -8,6 +8,8 @@ Ngày xưa, nhập tiếng Việt thì phải dùng một bố trí bàn phím n
 
 ### Tôi thường ghé vào những trang Web có cài đặt bộ gõ rồi. Tôi dùng AVIM cho Firefox làm gì?
 
+Với AVIM cho Firefox, bạn có thể nhập tiếng Việt trực tiếp vào tất cả mọi trang Web và toàn bộ Firefox, bao gồm các thanh tìm kiếm. Hơn nữa, con nháy đứng yên khi hoàn tác và làm lại, để cho bạn không bị mất chỗ. Bạn không cần tắt các bộ gõ trong trang Web; AVIM sẽ tự động tắt các bộ gõ này để tránh sự xung đột.
+
 ### Tôi dùng Chrome và thích các Công cụ nhập liệu của Google. Đổi qua AVIM cho Firefox làm gì?
 
 ### Nhưng tôi rất quen với Chrome. Có làm được một bản AVIM dành cho Chrome không?
