@@ -14,6 +14,7 @@
 
 ##### English
 [Homepage](http://avim.1ec5.org/en/)<br />
+[Frequently asked questions](Frequently asked questions)<br />
 [Features](Features)<br />
 [Feature comparison](http://avim.1ec5.org/en/compare.html)<br />
 [Screenshots](Screenshots)<br />
