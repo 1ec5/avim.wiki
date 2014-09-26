@@ -8,4 +8,4 @@ content/frame.js is loaded once per window as a “chrome script” and, in Elec
 
 The content scripts live in the content/editors/ directory. A content script is intended to be called once per keystroke. It has direct access to Web content, so it must be locked down in an unprivileged context. The Silverlight content script is slightly different in that it registers its own `keypress` event handlers on individual plugin instances.
 
-The Google Docs and Scintilla/SciMoz support scripts are lazily paged in when required. However, they do not access Web content directly, so they are loaded as privileged subscripts without the use of a `Sandbox`. They each define a function that is stored for the lifetime of frame.js and called repeatedly in response to `keypress` events.
+The Google Docs and Scintilla/SciMoz support scripts are lazily paged in when required. Because they don’t access Web content directly, they are loaded as privileged subscripts without the use of a `Sandbox`. They each define a function that is stored for the lifetime of frame.js and called repeatedly in response to `keypress` events.
