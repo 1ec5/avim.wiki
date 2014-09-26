@@ -22,7 +22,11 @@ AVIM cũng tương thích với tất cả những ứng dụng Web phổ biến
 
 ### Nhưng tôi rất quen với Chrome. Có làm được một bản AVIM dành cho Chrome không?
 
+Nguyễn Kim Kha đã tạo ra tiện ích mở rộng [AVIM cho Chrome](https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh). Nó khác hẳn với AVIM cho Firefox, vì Chrome hạn chế các tiện ích mở rộng: AVIM cho Chrome không hoạt động trong thanh tìm kiếm hoặc Google Docs, và các chức năng hoàn tác và làm lại chưa ổn.
+
 ### Hệ điều hành của tôi đã có bộ gõ rồi. Tôi dùng AVIM cho Firefox làm gì?
+
+Nếu bạn nhận thấy một lỗi bỏ dấu, AVIM cho phép trở lại và chỉnh sửa dấu đó mà không cần đánh lại cả từ.
 
 ### AVIM có an toàn không?
 
