@@ -1,7 +1,5 @@
 [English](Frequently asked questions) | **Tiếng Việt**
 
-_Tài liệu này chưa xong._
-
 ### Bộ gõ là gì? Tại sao cần bộ gõ để nhập tiếng Việt?
 
 [Bộ gõ](https://vi.wikipedia.org/wiki/B%E1%BB%99_g%C3%B5) là công cụ hỗ trợ bàn phím bình thường của bạn để bạn viết văn bản trong những ngôn ngữ có chữ cái phức tạp. Chữ quốc ngữ phức tạp đến nỗi cần vào khoảng 100 phím trên bàn phím để ghi được tất cả các chữ có thể xảy ra trong tiếng Việt. (Không những vậy mà các máy chữ tiếng Trung có cả [hàng ngàn phím](https://commons.wikimedia.org/wiki/File:Chinese_typewriter.jpg)!)
@@ -44,4 +42,8 @@ Xem [Cách gõ tiếng Việt](Cách gõ tiếng Việt).
 
 ### Tại sao tôi không nhập được tiếng Việt trong các hộp Flash hay Java?
 
+Các phần bổ trợ như Flash và Java chạy như chương trình riêng tuy nhìn giống một phần của Firefox. AVIM và các phần mở rộng khác [không thể](https://github.com/1ec5/avim/issues/87) đối thoại với các phần bổ trợ này. Tuy nhiên, AVIM hỗ trợ phần mở rộng [Silverlight](http://www.microsoft.com/silverlight/). Gợi ý bạn liên lạc với nhà phát triển các chương trình Flash ưa thích để xin họ bao gồm [Viettyping cho Flash](http://vietdev.sourceforge.net/jscript/flashviettyping/) hoặc chuyển đổi qua Silverlight.
+
 ### Tại sao AVIM không tương thích với những trang tôi hay dùng?
+
+Xin vui lòng [báo cáo lỗi này](https://github.com/1ec5/avim/issues/new), và chúng tôi sẽ cố gắng tìm hiểu vấn đề. Xin cho biết các số phiên bản của AVIM và Firefox, cũng như kiểu gõ hiện tại.
