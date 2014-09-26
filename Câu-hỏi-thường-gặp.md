@@ -1,5 +1,7 @@
 [English](Frequently asked questions) | **Tiếng Việt**
 
+_Tài liệu này chưa xong._
+
 ### Bộ gõ là gì? Tại sao cần bộ gõ để nhập tiếng Việt?
 
 [Bộ gõ](https://vi.wikipedia.org/wiki/B%E1%BB%99_g%C3%B5) là công cụ hỗ trợ bàn phím bình thường của bạn để bạn viết văn bản trong những ngôn ngữ có chữ cái phức tạp. Chữ quốc ngữ phức tạp đến nỗi cần vào khoảng 100 phím trên bàn phím để ghi được tất cả các chữ có thể xảy ra trong tiếng Việt. (Không những vậy mà các máy chữ tiếng Trung có cả [hàng ngàn phím](https://commons.wikimedia.org/wiki/File:Chinese_typewriter.jpg)!)
@@ -11,6 +13,12 @@ Ngày xưa, nhập tiếng Việt thì phải dùng một bố trí bàn phím n
 Với AVIM cho Firefox, bạn có thể nhập tiếng Việt trực tiếp vào tất cả mọi trang Web và toàn bộ Firefox, bao gồm các thanh tìm kiếm. Hơn nữa, con nháy đứng yên khi hoàn tác và làm lại, để cho bạn không bị mất chỗ. Bạn không cần tắt các bộ gõ trong trang Web; AVIM sẽ tự động tắt các bộ gõ này để tránh sự xung đột.
 
 ### Tôi dùng Chrome và thích các Công cụ nhập liệu của Google. Đổi qua AVIM cho Firefox làm gì?
+
+Các Công cụ nhập liệu của Google tự động bỏ dấu trên các từ khi bạn đang gõ. Tuy nhiên, để làm vậy, nó phải gửi cho máy chủ Google những gì bạn đang gõ. Khác với các Công cụ nhập liệu của Google, AVIM chẳng bao giờ gửi các phím bấm cho ai.
+
+Các Công cụ nhập liệu của Google cũng có một chế độ ít nguy hiểm hơn mà không tự động bỏ dấu. Nhưng đó thực sự không phải là bộ gõ mà chỉ là bố trí bàn phím. Nếu nhập các dấu sau khi nhập các chữ, các dấu sẽ xuất hiện vào chữ cuối cùng, chẳng hạn: “Vieṭ̂”. Với AVIM, các dấu phụ được đưa vào vị trí đúng, và bạn cũng có thể trở lại một từ đã gõ vào chỉnh sửa các dấu phụ mà không cần nhập từ lại.
+
+AVIM cũng tương thích với tất cả những ứng dụng Web phổ biến nhất, không chỉ những dịch vụ của Google.
 
 ### Nhưng tôi rất quen với Chrome. Có làm được một bản AVIM dành cho Chrome không?
 
