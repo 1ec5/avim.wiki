@@ -4,7 +4,7 @@
 
 An [input method editor](https://en.wikipedia.org/wiki/Input_method) (IME) is a tool that works with your ordinary keyboard so you can type in certain languages. The Vietnamese alphabet is so complicated with accent marks and tone marks that you’d need about 100 keys on a keyboard to type all the possible letters. (To put it in perspective, Chinese typewriters have [thousands of keys](https://commons.wikimedia.org/wiki/File:Chinese_typewriter.jpg)!)
 
-In the old days, to type Vietnamese, you’d use a keyboard layout like TCVN 6064:1995 or “Microsoft Windows”. But keyboard layouts are inconvenient: to type “viết” in TCVN, you have to type <kbd>v</kbd><kbd>i</kbd><kbd>3</kbd><kbd>8</kbd><kbd>t</kbd> – in that order. On the other hand, with an input method, you can type the accent marks in later: <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>e</kbd><kbd>t</kbd><kbd>j</kbd> in Telex, <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>t</kbd><kbd>^</kbd><kbd>.</kbd> in VIQR, etc.
+In the old days, to type Vietnamese, you’d use a keyboard layout like TCVN 6064:1995 or “Microsoft Windows”. But keyboard layouts are inconvenient: to type “viết” in TCVN, you have to type <kbd>v</kbd><kbd>i</kbd><kbd>3</kbd><kbd>8</kbd><kbd>t</kbd> – in that order. On the other hand, with an input method, you can type the accent marks in later: <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>e</kbd><kbd>t</kbd><kbd>s</kbd> in Telex, <kbd>v</kbd><kbd>i</kbd><kbd>e</kbd><kbd>t</kbd><kbd>^</kbd><kbd>'</kbd> in VIQR, etc.
 
 ### My favorite website already includes an IME. Why should I use AVIM for Firefox?
 
