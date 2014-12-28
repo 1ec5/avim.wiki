@@ -12,6 +12,7 @@ English | Español | Tiếng Việt
 [Feature comparison](http://avim.1ec5.org/en/compare.html) | | [So sánh tính năng](http://avim.1ec5.org/compare.html)
 [Test drive](http://avim.1ec5.org/en/demo.html) | | [Gõ thử](http://avim.1ec5.org/demo.html)
 [Version history](Version history) | [Historia de las versiones](Historia de las versiones) | [Lịch sử phiên bản](Lịch sử phiên bản)
+[Thank you](http://avim.1ec5.org/en/firstrun.html) | [Muchísimas gracias](http://avim.1ec5.org/es/firstrun.html) | [Cám ơn](http://avim.1ec5.org/firstrun.html)
 
 ## For developers
 
