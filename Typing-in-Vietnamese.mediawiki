@@ -1,6 +1,6 @@
 '''English''' | [[Entrada en vietnamita|Español]] | [[Cách gõ tiếng Việt|Tiếng Việt]]
 
-Once you install the extension and restart Firefox, the Mixed input method is automatically enabled. To toggle AVIM on and off, press Ctrl twice in a row (⌃⌃ on the Mac). To switch to a different input method, go to Edit ▸ Vietnamese Input or click on the panel labeled “Mixed” on the Add-on Bar. You can also use Ctrl+: and Ctrl+; (⌘: and ⌘; on the Mac) to cycle back and forth between the input methods. The input methods use the following key mappings:
+Once you install the extension and restart Firefox, the Mixed input method is automatically enabled. To toggle AVIM on and off, click AVIM’s toolbar button (labeled “Mixed” by default), or press Ctrl twice in a row (⌃⌃ on the Mac). To switch to a different input method, go to Edit ▸ Vietnamese Input or click the arrow next to AVIM’s toolbar button. You can also use Ctrl+: and Ctrl+; (⌘: and ⌘; on the Mac) to cycle back and forth between the input methods. The input methods use the following key mappings:
 
 {|
 |+ '''Input methods in AVIM'''
