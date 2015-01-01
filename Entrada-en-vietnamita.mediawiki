@@ -1,6 +1,6 @@
 [[Typing in Vietnamese|English]] | '''Español''' | [[Cách gõ tiếng Việt|Tiếng Việt]]
 
-Tan pronto como instales la extensión y reinicies Firefox, el método de entrada Mixto se activará automaticamente. Para activar o desactivar AVIM, haz clic en el botón de AVIM en la barra de herramientas, o presionar Ctrl dos veces seguidas (⌃⌃ en el Mac). Para cambiar a otro método de entrada, ve a Editar ▸ Entrada en Vietnamita o haz clic en la flecha a la derecha al botón de AVIM. También puedes usar Ctrl+: y Ctrl+; (⌘: y ⌘; en el Mac) para regresar y avanzar en la lista de métodos de entrada. Los métodos usan las teclas siguientes:
+Tan pronto como instales la extensión y reinicies Firefox, el método de entrada Mixto se activará automaticamente. Para activar o desactivar AVIM, haz clic en el botón de AVIM en la barra de herramientas (inicialmente con el texto “Mixto”) o presionar Ctrl dos veces seguidas (⌃⌃ en el Mac). Para cambiar a otro método de entrada, ve a Editar ▸ Entrada en Vietnamita o haz clic en la flecha a la derecha al botón de AVIM. También puedes usar Ctrl+: y Ctrl+; (⌘: y ⌘; en el Mac) para regresar y avanzar en la lista de métodos de entrada. Los métodos usan las teclas siguientes:
 
 {|
 |+ '''Los métodos de entrada de AVIM'''
