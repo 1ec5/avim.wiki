@@ -42,7 +42,7 @@ Xem [Cách gõ tiếng Việt](Cách gõ tiếng Việt).
 
 ### Tại sao tôi không nhập được tiếng Việt trong các hộp Flash hay Java?
 
-Các phần bổ trợ như Flash và Java chạy như chương trình riêng tuy nhìn giống một phần của Firefox. AVIM và các phần mở rộng khác [không thể](https://github.com/1ec5/avim/issues/87) đối thoại với các phần bổ trợ này. Tuy nhiên, AVIM hỗ trợ phần mở rộng [Silverlight](http://www.microsoft.com/silverlight/). Gợi ý bạn liên lạc với nhà phát triển các chương trình Flash ưa thích để xin họ bao gồm [Viettyping cho Flash](http://vietdev.sourceforge.net/jscript/flashviettyping/) hoặc chuyển đổi qua Silverlight.
+Các phần bổ trợ như Flash và Java chạy như chương trình riêng tuy nhìn giống một phần của Firefox. AVIM và các phần mở rộng khác [không thể](https://github.com/1ec5/avim/issues/87) đối thoại với các phần bổ trợ này. Tuy nhiên, AVIM hỗ trợ phần bổ trợ [Silverlight](http://www.microsoft.com/silverlight/). Gợi ý bạn liên lạc với nhà phát triển các chương trình Flash ưa thích để xin họ bao gồm [Viettyping cho Flash](http://vietdev.sourceforge.net/jscript/flashviettyping/) hoặc chuyển đổi qua Silverlight.
 
 ### Tại sao AVIM không tương thích với những trang tôi hay dùng?
 
