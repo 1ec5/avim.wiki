@@ -29,3 +29,7 @@ AVIM can be installed into the following applications:
 ### Other requirements
 
 To type Vietnamese into Silverlight applets, install [Microsoft Silverlight](http://www.microsoft.com/getsilverlight/get-started/install/) 2.0+.
+
+----
+
+Still stuck using Chrome, Cốc Cốc, or Opera? Install [AVIM for Chrome](https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh?hl=en) by Nguyễn Kim Kha. Please note that, due to technical limitations, these “lite” input method editors cannot be as user-friendly as AVIM for Firefox.
