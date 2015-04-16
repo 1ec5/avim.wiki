@@ -29,3 +29,7 @@ Bạn có thể cài đặt AVIM vào các ứng dụng sau:
 ### Các yêu cầu khác
 
 Để nhập tiếng Việt vào các applet Silverlight, hãy cài đặt [Microsoft Silverlight](http://www.microsoft.com/getsilverlight/get-started/install/) 2.0+.
+
+----
+
+Vẫn còn sử dụng Chrome, Cốc Cốc, hoặc Opera? Hãy cài đặt [AVIM cho Chrome](https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh?hl=vi) do Nguyễn Kim Kha phát triển. Xin lưu ý: do hạn chế về kỹ thuật, bộ gõ “nhẹ” này không thể được tiện lợi bằng AVIM cho Firefox.
