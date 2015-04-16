@@ -30,4 +30,4 @@ Para teclear la vietnamita en los applets de Silverlight, tienes que instalar [M
 
 ----
 
-Todavía te limitas a usar Chrome, Cốc Cốc, u Opera? Instalar [AVIM para Chrome](https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh?hl=es) por Nguyễn Kim Kha. Nota bien que, por las limitaciones técnicas, esos editores de método de entrada “lite” no pueden ser tan completo como AVIM para Firefox.
+Todavía te limitas a usar Chrome, Cốc Cốc, u Opera? Instalar [AVIM para Chrome](https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh?hl=es) por Nguyễn Kim Kha. Nota bien que, por las limitaciones técnicas, ese editor de método de entrada “lite” no puede ser tan completo como AVIM para Firefox.
