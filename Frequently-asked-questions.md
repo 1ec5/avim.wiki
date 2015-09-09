@@ -42,7 +42,9 @@ See [Typing in Vietnamese](Typing in Vietnamese).
 
 ### Why can’t I type Vietnamese into Flash or Java?
 
-The short answer is that plugins like Flash and Java run like separate programs, even if they look like they’re part of Firefox. It [isn’t possible](https://github.com/1ec5/avim/issues/87) for AVIM or any other extension to communicate with these plugins. However, AVIM does feature support for the [Silverlight](http://www.microsoft.com/silverlight/) plugin. Consider contacting the developer of your favorite Flash applications about either [Viettyping for Flash](http://vietdev.sourceforge.net/jscript/flashviettyping/) or Silverlight.
+The short answer is that plugins like Flash and Java run like separate programs, even if they look like they’re part of Firefox. It [isn’t possible](https://github.com/1ec5/avim/issues/87) for AVIM or any other extension to communicate with these plugins. However, AVIM does feature support for the [Silverlight](http://www.microsoft.com/silverlight/) plugin.
+
+Consider contacting the developer of your favorite Flash applications about either [Viettyping for Flash](http://vietdev.sourceforge.net/jscript/flashviettyping/) or Silverlight. Also, please [vote](https://bugzilla.mozilla.org/page.cgi?id=voting/user.html&bug_id=1143488#vote_1143488) for [Mozilla bug 1,143,488](https://bugzilla.mozilla.org/show_bug.cgi?id=1143488), which would add input field support to [Shumway](http://mozilla.github.io/shumway/), an extension that runs Flash applications so that you don’t need a plugin.
 
 ### Can you fix AVIM? It doesn’t work on my favorite website.
 
