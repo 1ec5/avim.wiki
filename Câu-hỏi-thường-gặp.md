@@ -44,7 +44,7 @@ Xem [Cách gõ tiếng Việt](Cách gõ tiếng Việt).
 
 Các phần bổ trợ như Flash và Java chạy như chương trình riêng tuy nhìn giống một phần của Firefox. AVIM và các phần mở rộng khác [không thể](https://github.com/1ec5/avim/issues/87) đối thoại với các phần bổ trợ này. Tuy nhiên, AVIM hỗ trợ phần bổ trợ [Silverlight](http://www.microsoft.com/silverlight/).
 
-Gợi ý bạn liên lạc với nhà phát triển các chương trình Flash ưa thích để xin họ bao gồm [Viettyping cho Flash](http://vietdev.sourceforge.net/jscript/flashviettyping/) hoặc chuyển đổi qua Silverlight. Hơn nữa, xin hãy [bỏ phiếu](https://bugzilla.mozilla.org/page.cgi?id=voting/user.html&bug_id=1143488#vote_1143488) cho [lỗi 1.143.488 của Mozilla](https://bugzilla.mozilla.org/show_bug.cgi?id=1143488), đây là yêu cầu hỗ trợ hộp văn bản trong [Shumway](http://mozilla.github.io/shumway/), một phần mở rộng chạy chương trình Flash để đỡ phải cài đặt phần bổ trợ.
+Gợi ý bạn liên lạc với nhà phát triển các chương trình Flash ưa thích để xin họ bao gồm [Viettyping cho Flash](http://vietdev.sourceforge.net/jscript/flashviettyping/) hoặc chuyển đổi qua Silverlight. Hơn nữa, xin hãy [bỏ phiếu](https://bugzilla.mozilla.org/page.cgi?id=voting/user.html&bug_id=1143488#vote_1143488) cho [lỗi 1.143.488 của Mozilla](https://bugzilla.mozilla.org/show_bug.cgi?id=1143488), đây là yêu cầu hỗ trợ các hộp văn bản trong [Shumway](http://mozilla.github.io/shumway/), một phần mở rộng chạy chương trình Flash để đỡ phải cài đặt phần bổ trợ.
 
 ### Tại sao AVIM không tương thích với những trang tôi hay dùng?
 
