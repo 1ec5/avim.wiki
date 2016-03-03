@@ -42,6 +42,8 @@ Once you install the extension and restart Firefox, the Mixed input method is au
 | rowspan="2" colspan="2" | Remove a diacritic || z || 0 || colspan="2" | -
 |-
 | colspan="4" | Shift+Backspace or ⇧⌫
+|-
+| colspan="2" | Insert syllable break || Shift+Space or ⇧Space
 |}
 
 # Automatically transformed into the đồng sign when preceded immediately by a number (e.g., “1.000₫”).
