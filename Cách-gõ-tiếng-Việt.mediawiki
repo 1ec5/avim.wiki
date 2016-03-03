@@ -42,6 +42,8 @@ Sau khi bạn cài đặt phần mở rộng và khởi động lại Firefox, k
 | rowspan="2" colspan="2" | Xóa dấu || z || 0 || colspan="2" | -
 |-
 | colspan="4" | Shift+Backspace hoặc ⇧⌫
+|-
+| colspan="2" | Ngắt âm tiết || colspan="4" | Shift+Dấu cách hoặc ⇧Dấu cách
 |}
 
 # Tự động trở thành ký tự đồng khi nằm ngay đằng sau con số (vd: “1.000₫”).
