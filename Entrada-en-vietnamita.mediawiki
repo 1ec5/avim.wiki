@@ -41,7 +41,9 @@ Tan pronto como instales la extensión y reinicies Firefox, el método de entrad
 |-
 | rowspan="2" colspan="2" | Borrar un signo diacrítico || z || 0 || colspan="2" | -
 |-
-| colspan="4" | Shift+Backspace o ⇧⌫
+| colspan="4" | Mayús+Retroceso o ⇧⌫
+|-
+| colspan="2" | Insertar una ruptura silábica || colspan="4" | Mayús+Espacio o ⇧Espacio
 |}
 
 # Automáticamente transformada un el símbolo đồng cuando sigue inmediatamente un número (e.g., “1.000₫”).
