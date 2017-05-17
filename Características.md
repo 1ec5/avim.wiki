@@ -1,4 +1,4 @@
-[English](Features) | **Español** | [Tiếng Việt](Tính năng)
+[English](Features) | **Español** | [Tiếng Việt](Tính-năng)
 
 La extensión AVIM te trae las **conveniencias modernas** de teclear vietnamita con uno de los editores de método de entrada vietnamitas más rápido, con más funciones:
 
