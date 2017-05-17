@@ -1,4 +1,4 @@
-**English** | [Tiếng Việt](Câu hỏi thường gặp)
+**English** | [Tiếng Việt](Câu-hỏi-thường-gặp)
 
 ### What is an IME? Why do I need an IME to type in Vietnamese?
 
@@ -38,7 +38,7 @@ Firefox does occasionally check addons.mozilla.org to see whether your copy of A
 
 ### How do I use this thing?
 
-See [Typing in Vietnamese](Typing in Vietnamese).
+See [Typing in Vietnamese](Typing-in-Vietnamese).
 
 ### Why can’t I type Vietnamese into Flash or Java?
 
