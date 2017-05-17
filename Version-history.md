@@ -1,4 +1,4 @@
-**English** | [Español](Historia de las versiones) | [Tiếng Việt](Lịch sử phiên bản)
+**English** | [Español](Historia-de-las-versiones) | [Tiếng Việt](Lịch-sử-phiên-bản)
 
 **[See all releases here.](https://github.com/1ec5/avim/releases)**
 
