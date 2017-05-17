@@ -1,4 +1,4 @@
-[English](Frequently asked questions) | **Tiếng Việt**
+[English](Frequently-asked-questions) | **Tiếng Việt**
 
 ### Bộ gõ là gì? Tại sao cần bộ gõ để nhập tiếng Việt?
 
@@ -34,11 +34,11 @@ Có chứ! AVIM thao tác với các trang Web thông qua các “thùng cát”
 
 Có chứ! Khác với [những bộ gõ tiếng Việt phổ biến khác](https://chrome.google.com/webstore/detail/google-input-tools/mclkkofklkfljcocdinagocijmpgbhab), AVIM chẳng bao giờ gửi phím của bạn cho ai trong lúc gõ. Phần mở rộng này hoàn toàn hoạt động trên máy của bạn.
 
-Firefox có thỉnh thoảng kiểm tra những bản cập nhật AVIM trên addons.mozilla.org. Khi nào Firefox kiểm tra vậy, các số phiên bản Firefox và AVIM hiện tại được gửi cho máy chủ của Mozilla. Những thông tin cá nhân không được gửi. Ngoài ra, nếu bạn sử dụng [Firefox Đồng bộ](https://account.services.mozilla.com/), các [tùy chọn AVIM](Cách tùy biến) – thí dụ kiểu gõ hiện tại của bạn – được sao lưu trên tài khoản Đồng bộ của bạn. Bạn có thể tắt các chức năng này dùng hộp Tùy chọn hoặc Tùy chỉnh trong Firefox.
+Firefox có thỉnh thoảng kiểm tra những bản cập nhật AVIM trên addons.mozilla.org. Khi nào Firefox kiểm tra vậy, các số phiên bản Firefox và AVIM hiện tại được gửi cho máy chủ của Mozilla. Những thông tin cá nhân không được gửi. Ngoài ra, nếu bạn sử dụng [Firefox Đồng bộ](https://account.services.mozilla.com/), các [tùy chọn AVIM](Cách-tùy-biến) – thí dụ kiểu gõ hiện tại của bạn – được sao lưu trên tài khoản Đồng bộ của bạn. Bạn có thể tắt các chức năng này dùng hộp Tùy chọn hoặc Tùy chỉnh trong Firefox.
 
 ### Làm sao dùng công cụ này?
 
-Xem [Cách gõ tiếng Việt](Cách gõ tiếng Việt).
+Xem [Cách gõ tiếng Việt](Cách-gõ-tiếng-Việt).
 
 ### Tại sao tôi không nhập được tiếng Việt trong các hộp Flash hay Java?
 
