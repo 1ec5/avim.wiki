@@ -1,4 +1,4 @@
-[English](System requirements) | [Español](Requisitos del sistema) | **Tiếng Việt**
+[English](System-requirements) | [Español](Requisitos-del-sistema) | **Tiếng Việt**
 
 Bạn có thể cài đặt AVIM vào các ứng dụng sau:
 
