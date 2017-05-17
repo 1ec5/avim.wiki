@@ -1,4 +1,4 @@
-**English** | [Español](Características) | [Tiếng Việt](Tính năng)
+**English** | [Español](Características) | [Tiếng Việt](Tính-năng)
 
 The AVIM extension brings you **modern Vietnamese typing** with one of the fastest, most full-featured Vietnamese IMEs around:
 
