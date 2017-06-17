@@ -5,6 +5,7 @@ AVIM can be installed into the following applications:
 * [Mozilla Firefox](http://www.mozilla.org/en-US/firefox/) 2.0+
 * [Mozilla Thunderbird](http://www.mozilla.org/en-US/thunderbird/) 2.0+
 * [SeaMonkey](http://www.seamonkey-project.org/) 1.1+
+* [Pale Moon](https://www.palemoon.org/)
 * [Nightingale](http://getnightingale.com/)
 * [Postbox](http://www.postbox-inc.com/) 1.0+
 * [Komodo IDE](http://www.activestate.com/komodo-ide) / [Komodo Edit](http://www.activestate.com/komodo-edit) 4.0+
